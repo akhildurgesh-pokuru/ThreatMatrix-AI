@@ -42,6 +42,8 @@ def test_all_mandatory_models_serve_real_predictions(api, no_network):
 def test_serving_reproduces_the_stored_test_predictions(api):
     """The API's single-URL path must give the same probabilities as the batch evaluation."""
     import pyarrow.parquet as pq
+    if not (ROOT / "data/processed/test_flagged.parquet").exists():
+        pytest.skip("needs the dataset: the prepared test file is not on this computer")
     test = next(pq.ParquetFile(ROOT / "data/processed/test_flagged.parquet").iter_batches(batch_size=40)).to_pandas()
     service = api.app.state.inference
     for model_id in MANDATORY_MODELS:

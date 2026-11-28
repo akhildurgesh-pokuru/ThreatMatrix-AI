@@ -3,7 +3,7 @@
 The platform is designed to run on your own computer; no cloud service or container is needed.
 
 ## Requirements
-Python 3.11 (3.10-3.12), Node.js 20.19+ (24 used), about 8 GB RAM. macOS needs `brew install libomp`
+Python 3.11, Node.js 20.19+ (24 used), about 8 GB RAM. macOS needs `brew install libomp`
 for XGBoost; Debian/Ubuntu needs `libgomp1`.
 
 ## Local setup
@@ -39,8 +39,10 @@ npm --prefix frontend run dev
 Open <http://localhost:5173>.
 
 ## Distributing model artifacts
-Model files are excluded from Git. Zip `artifacts/`, `evaluation/metrics/` and `evaluation/reports/` and share them
-through a release asset, Git LFS or object storage, then unzip into the project root. Checksums in
+The final models, preprocessing files, registry and result summaries are committed to Git (the largest file is about
+35 MB, below GitHub's 100 MB limit), so a clone runs without the dataset or any training. After retraining, commit the
+changed files in `artifacts/` and `evaluation/` together. Every retrain adds new binary copies to the Git history; if
+the repository grows too large, move the models to a release asset or Git LFS. Checksums in
 `artifacts/model_registry.json` are verified before any file is loaded. **Only load artifacts you created or trust:**
 `.joblib` and `.keras` files can execute code.
 

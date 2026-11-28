@@ -13,14 +13,8 @@ data/processed/
 data/splits/**/*.parquet
 evaluation/predictions/
 evaluation/profiles/
-# Large artifacts: distribute separately (see docs/DEPLOYMENT_GUIDE.md)
-artifacts/trained_models/*.joblib
-artifacts/trained_models/*.keras
-artifacts/trained_models/*.json
-!artifacts/trained_models/*.meta.json
-!artifacts/trained_models/*.calibration.json
-!artifacts/trained_models/production.json
-!artifacts/trained_models/ensemble.json
+# The final trained models (about 46 MB) ARE committed so that a clone can run without training.
+artifacts/trained_models/*.staging.*
 artifacts/checkpoints/
 artifacts/profiles/
 artifacts/versions/

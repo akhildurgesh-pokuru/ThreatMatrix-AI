@@ -41,6 +41,32 @@ SQLite, React, TypeScript, Vite, Tailwind CSS, Recharts, pytest, Vitest.
 Labels: 0 benign, 1 malicious. Put the files in `data/raw/`. Details and bias risks:
 [description](docs/DATASET_DESCRIPTION.md), [audit](docs/DATASET_AUDIT.md), [features](docs/FEATURE_DICTIONARY.md).
 
+## Run on another computer
+The trained models are included in the repository, so **no dataset and no training are needed**.
+
+Install first: [Python 3.11](https://www.python.org/downloads/) (**3.13 and 3.10 do not work**),
+[Node.js](https://nodejs.org) 22 or newer, and Git. On macOS also run `brew install libomp`.
+
+macOS (Apple silicon) or Linux:
+```bash
+git clone https://github.com/akhildurgesh-pokuru/URL-AI.git
+cd URL-AI
+python3.11 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+.venv/bin/python -m scripts.start
+```
+Windows (PowerShell):
+```powershell
+git clone https://github.com/akhildurgesh-pokuru/URL-AI.git
+cd URL-AI
+py -3.11 -m venv .venv
+.venv\Scripts\python -m pip install -r requirements.txt
+.venv\Scripts\python -m scripts.start
+```
+The first start also installs the web page packages. Open <http://localhost:5173>. Later runs need only the last
+command. Tested on macOS with Apple silicon; Linux and Windows are not yet tested, and Intel Macs are not supported
+by this TensorFlow version.
+
 ## Setup
 ```bash
 python3.11 -m venv .venv

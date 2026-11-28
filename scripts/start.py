@@ -18,6 +18,7 @@ import urllib.request
 import webbrowser
 
 from preprocessing.data_loader import ROOT
+from training.training_utils import profile_paths
 
 FRONTEND = ROOT / "frontend"
 
@@ -61,6 +62,17 @@ def shut_down(processes: list[subprocess.Popen]) -> None:
             os.killpg(p.pid, signal.SIGKILL)
 
 
+def missing_model_files(profile: str) -> list[str]:
+    """Model files the registry lists as available but that are not on this computer."""
+    paths = profile_paths(profile)
+    if not paths.registry.exists():
+        return [str(paths.registry.relative_to(ROOT))]
+    registry = json.loads(paths.registry.read_text(encoding="utf-8"))
+    wanted = [paths.preprocessor, paths.tokenizer]
+    wanted += [paths.artifacts / m["artifact"] for m in registry["models"].values() if m.get("available")]
+    return [str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p) for p in wanted if not p.exists()]
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--no-browser", action="store_true")
@@ -77,6 +89,11 @@ def main() -> None:
     if not (FRONTEND / "node_modules").exists():
         print("Installing web page packages (first run only)…", flush=True)
         subprocess.check_call([npm, "ci", "--no-audit", "--no-fund"], cwd=FRONTEND)
+    missing = missing_model_files(os.environ.get("SAFEURL_PROFILE", "development"))
+    if missing:
+        raise SystemExit("The trained model files are missing from this copy:\n  " + "\n  ".join(missing)
+                         + "\nGet the latest version (git pull). If they are still missing, whoever shared the "
+                           "project must commit artifacts/ (see docs/DEPLOYMENT_GUIDE.md).")
     web = f"http://localhost:{args.frontend_port}"
     env = dict(os.environ, TF_CPP_MIN_LOG_LEVEL=os.environ.get("TF_CPP_MIN_LOG_LEVEL", "2"),
                VITE_BACKEND_URL=f"http://127.0.0.1:{args.backend_port}",

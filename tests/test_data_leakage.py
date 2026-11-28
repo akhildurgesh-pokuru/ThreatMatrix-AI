@@ -64,7 +64,7 @@ def test_class_weights_balance_the_classes():
     assert w[0] * 90 == pytest.approx(w[1] * 10)
 
 
-@pytest.mark.skipif(not (ROOT / "data/splits/development/manifest.json").exists(), reason="no development split")
+@pytest.mark.skipif(not (ROOT / "data/splits/development/train.parquet").exists(), reason="no development split data")
 def test_real_development_split_is_disjoint():
     parts = {p: pd.read_parquet(ROOT / f"data/splits/development/{p}.parquet")
              for p in ("train", "validation", "calibration")}

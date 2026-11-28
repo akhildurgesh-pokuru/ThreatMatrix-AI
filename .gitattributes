@@ -1,0 +1,6 @@
+# Model files are checksum-verified before loading, so Git must never convert their line endings.
+artifacts/** -text
+*.keras binary
+*.joblib binary
+# macOS/Linux launcher needs Unix line endings.
+*.command text eol=lf
