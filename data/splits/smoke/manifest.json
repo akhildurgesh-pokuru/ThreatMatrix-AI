@@ -1,0 +1,40 @@
+{
+  "profile": "smoke",
+  "seed": 42,
+  "train_fingerprint": "c8f006add055e086",
+  "requested": {
+    "train": 10000,
+    "validation": 2000,
+    "calibration": 2000
+  },
+  "fractions": {
+    "train": 0.8,
+    "validation": 0.1,
+    "calibration": 0.1
+  },
+  "grouping": "registrable domain (offline public suffix list, private suffixes included)",
+  "partitions": {
+    "train": {
+      "rows": 10000,
+      "benign": 7840,
+      "malicious": 2160,
+      "available_in_partition": 5017253,
+      "row_id_sha256": "894135a73a7bf544"
+    },
+    "validation": {
+      "rows": 2000,
+      "benign": 1558,
+      "malicious": 442,
+      "available_in_partition": 611757,
+      "row_id_sha256": "be5cad9f47f0019f"
+    },
+    "calibration": {
+      "rows": 2000,
+      "benign": 1435,
+      "malicious": 565,
+      "available_in_partition": 665842,
+      "row_id_sha256": "563dcecf9c282f11"
+    }
+  },
+  "split_id": "ce961e129d37"
+}

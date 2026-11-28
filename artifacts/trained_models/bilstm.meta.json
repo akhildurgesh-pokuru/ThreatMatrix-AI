@@ -1,0 +1,275 @@
+{
+  "model_id": "bilstm",
+  "display_name": "Character BiLSTM",
+  "input_kind": "char",
+  "version": "development-f06b8e25",
+  "run_signature": "f06b8e25fcca8fd9",
+  "profile": "development",
+  "trained_at": "2026-11-28T12:52:42+00:00",
+  "seed": 42,
+  "training_seconds": 2533.66,
+  "split_id": "62a76ebb8530",
+  "dataset_fingerprint": "c8f006add055e086",
+  "feature_schema": "safeurl-lexical-1-5e2ca4b56c",
+  "n_features": 95,
+  "sample_counts": {
+    "train": 200000,
+    "validation": 40000,
+    "calibration": 40000
+  },
+  "class_weights": {
+    "0": 0.6377835745218218,
+    "1": 2.314439789848867
+  },
+  "artifact": "bilstm.keras",
+  "artifact_sha256": "45d128c20dbdf93f317a60ce4ce84c4b21dc4d773f2b69060eeeb34f2c01a700",
+  "artifact_bytes": 1011995,
+  "metrics_at_default_threshold": {
+    "train": {
+      "samples": 200000,
+      "malicious_samples": 43207,
+      "benign_samples": 156793,
+      "accuracy": 0.929225,
+      "precision": 0.822312949321026,
+      "recall": 0.8577313861179902,
+      "f1": 0.8396488246955537,
+      "benign_precision": 0.9603245294709937,
+      "benign_recall": 0.9489262913522926,
+      "benign_f1": 0.9545913866388643,
+      "macro_precision": 0.8913187393960098,
+      "macro_recall": 0.9033288387351414,
+      "macro_f1": 0.897120105667209,
+      "weighted_f1": 0.9297597702694412,
+      "balanced_accuracy": 0.9033288387351414,
+      "true_positives": 37060,
+      "true_negatives": 148785,
+      "false_positives": 8008,
+      "false_negatives": 6147,
+      "false_positive_rate": 0.05107370864770749,
+      "false_negative_rate": 0.14226861388200987,
+      "specificity": 0.9489262913522926,
+      "threshold": 0.5,
+      "roc_auc": 0.9555909499894483,
+      "average_precision": 0.9215410098265251,
+      "pr_auc": 0.9215404925859557,
+      "brier_score": 0.0605286589783914,
+      "expected_calibration_error": 0.08839145618731391
+    },
+    "validation": {
+      "samples": 40000,
+      "malicious_samples": 8838,
+      "benign_samples": 31162,
+      "accuracy": 0.916625,
+      "precision": 0.7959556846294503,
+      "recall": 0.8372935053179452,
+      "f1": 0.8161014612627516,
+      "benign_precision": 0.9531641859101716,
+      "benign_recall": 0.9391245748026442,
+      "benign_f1": 0.9460922977450901,
+      "macro_precision": 0.874559935269811,
+      "macro_recall": 0.8882090400602947,
+      "macro_f1": 0.8810968795039209,
+      "weighted_f1": 0.9173708224243173,
+      "balanced_accuracy": 0.8882090400602947,
+      "true_positives": 7400,
+      "true_negatives": 29265,
+      "false_positives": 1897,
+      "false_negatives": 1438,
+      "false_positive_rate": 0.060875425197355754,
+      "false_negative_rate": 0.16270649468205475,
+      "specificity": 0.9391245748026442,
+      "threshold": 0.5,
+      "roc_auc": 0.9428874553013293,
+      "average_precision": 0.9031042944117258,
+      "pr_auc": 0.9031007233585806,
+      "brier_score": 0.06911768305610394,
+      "expected_calibration_error": 0.08786598512714733
+    }
+  },
+  "environment": {
+    "python": "3.11.14",
+    "machine": "arm64",
+    "system": "Darwin"
+  },
+  "implementation": "Keras",
+  "hyperparameters": {
+    "embedding_dim": 64,
+    "lstm_units": 64,
+    "dense_units": 64,
+    "dropout": 0.3,
+    "learning_rate": 0.001,
+    "max_epochs": 30,
+    "optimizer": "adam",
+    "loss": "binary_crossentropy",
+    "max_len": 128,
+    "vocab_size": 91
+  },
+  "truncation_rate_train": 0.010565,
+  "history": [
+    {
+      "epoch": 1,
+      "accuracy": 0.8744549751281738,
+      "loss": 0.36707091331481934,
+      "pr_auc": 0.8258422017097473,
+      "val_accuracy": 0.9018750190734863,
+      "val_loss": 0.30467039346694946,
+      "val_pr_auc": 0.8663772344589233,
+      "learning_rate": 0.0010000000474974513
+    },
+    {
+      "epoch": 2,
+      "accuracy": 0.9023749828338623,
+      "loss": 0.3153919279575348,
+      "pr_auc": 0.8732123374938965,
+      "val_accuracy": 0.9099249839782715,
+      "val_loss": 0.2748739719390869,
+      "val_pr_auc": 0.8794808983802795,
+      "learning_rate": 0.0010000000474974513
+    },
+    {
+      "epoch": 3,
+      "accuracy": 0.9103900194168091,
+      "loss": 0.2961924970149994,
+      "pr_auc": 0.8883442282676697,
+      "val_accuracy": 0.9167749881744385,
+      "val_loss": 0.2535664141178131,
+      "val_pr_auc": 0.8878458142280579,
+      "learning_rate": 0.0010000000474974513
+    },
+    {
+      "epoch": 4,
+      "accuracy": 0.9167249798774719,
+      "loss": 0.28376808762550354,
+      "pr_auc": 0.8971507549285889,
+      "val_accuracy": 0.9064750075340271,
+      "val_loss": 0.2613007128238678,
+      "val_pr_auc": 0.891602098941803,
+      "learning_rate": 0.0005000000237487257
+    },
+    {
+      "epoch": 5,
+      "accuracy": 0.9220449924468994,
+      "loss": 0.2696288228034973,
+      "pr_auc": 0.9066584706306458,
+      "val_accuracy": 0.9174249768257141,
+      "val_loss": 0.2512122392654419,
+      "val_pr_auc": 0.8981189727783203,
+      "learning_rate": 0.0005000000237487257
+    },
+    {
+      "epoch": 6,
+      "accuracy": 0.9239850044250488,
+      "loss": 0.2649931311607361,
+      "pr_auc": 0.90951007604599,
+      "val_accuracy": 0.9103000164031982,
+      "val_loss": 0.2648463249206543,
+      "val_pr_auc": 0.8998260498046875,
+      "learning_rate": 0.0002500000118743628
+    },
+    {
+      "epoch": 7,
+      "accuracy": 0.9266999959945679,
+      "loss": 0.2572137415409088,
+      "pr_auc": 0.9144470691680908,
+      "val_accuracy": 0.9219250082969666,
+      "val_loss": 0.23617570102214813,
+      "val_pr_auc": 0.8996530771255493,
+      "learning_rate": 0.0002500000118743628
+    },
+    {
+      "epoch": 8,
+      "accuracy": 0.928255021572113,
+      "loss": 0.2545744776725769,
+      "pr_auc": 0.9158033132553101,
+      "val_accuracy": 0.9138749837875366,
+      "val_loss": 0.2528272569179535,
+      "val_pr_auc": 0.9008727073669434,
+      "learning_rate": 0.0001250000059371814
+    },
+    {
+      "epoch": 9,
+      "accuracy": 0.9294899702072144,
+      "loss": 0.250745952129364,
+      "pr_auc": 0.9181762933731079,
+      "val_accuracy": 0.9200500249862671,
+      "val_loss": 0.24138057231903076,
+      "val_pr_auc": 0.9025039672851562,
+      "learning_rate": 6.25000029685907e-05
+    },
+    {
+      "epoch": 10,
+      "accuracy": 0.9304749965667725,
+      "loss": 0.24914851784706116,
+      "pr_auc": 0.9190206527709961,
+      "val_accuracy": 0.9166250228881836,
+      "val_loss": 0.24959172308444977,
+      "val_pr_auc": 0.9031803607940674,
+      "learning_rate": 3.125000148429535e-05
+    },
+    {
+      "epoch": 11,
+      "accuracy": 0.9304100275039673,
+      "loss": 0.24804805219173431,
+      "pr_auc": 0.919783890247345,
+      "val_accuracy": 0.9190999865531921,
+      "val_loss": 0.2421257048845291,
+      "val_pr_auc": 0.9028438925743103,
+      "learning_rate": 1.5625000742147677e-05
+    },
+    {
+      "epoch": 12,
+      "accuracy": 0.930994987487793,
+      "loss": 0.24778492748737335,
+      "pr_auc": 0.9198263883590698,
+      "val_accuracy": 0.9180499911308289,
+      "val_loss": 0.24647915363311768,
+      "val_pr_auc": 0.9027838706970215,
+      "learning_rate": 9.999999747378752e-06
+    }
+  ],
+  "best_epoch": 10,
+  "epochs_run": 12,
+  "batch_size": 256,
+  "selection_metric": "val_pr_auc",
+  "resumed_from_epoch": 0,
+  "parameters": 80193,
+  "model_summary": "Model: \"bilstm\"\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Layer (type)        \u2503 Output Shape      \u2503    Param # \u2503 Connected to      \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 characters          \u2502 (None, 128)       \u2502          0 \u2502 -                 \u2502\n\u2502 (InputLayer)        \u2502                   \u2502            \u2502                   \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 char_embedding      \u2502 (None, 128, 64)   \u2502      5,824 \u2502 characters[0][0]  \u2502\n\u2502 (Embedding)         \u2502                   \u2502            \u2502                   \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 not_equal           \u2502 (None, 128)       \u2502          0 \u2502 characters[0][0]  \u2502\n\u2502 (NotEqual)          \u2502                   \u2502            \u2502                   \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 bidirectional       \u2502 (None, 128)       \u2502     66,048 \u2502 char_embedding[0\u2026 \u2502\n\u2502 (Bidirectional)     \u2502                   \u2502            \u2502 not_equal[0][0]   \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 representation      \u2502 (None, 64)        \u2502      8,256 \u2502 bidirectional[0]\u2026 \u2502\n\u2502 (Dense)             \u2502                   \u2502            \u2502                   \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 dropout (Dropout)   \u2502 (None, 64)        \u2502          0 \u2502 representation[0\u2026 \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 malicious_probabil\u2026 \u2502 (None, 1)         \u2502         65 \u2502 dropout[0][0]     \u2502\n\u2502 (Dense)             \u2502                   \u2502            \u2502                   \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n Total params: 240,581 (939.77 KB)\n Trainable params: 80,193 (313.25 KB)\n Non-trainable params: 0 (0.00 B)\n Optimizer params: 160,388 (626.52 KB)\n",
+  "layers": [
+    {
+      "name": "characters",
+      "type": "InputLayer",
+      "output_shape": "(None, 128)",
+      "parameters": 0
+    },
+    {
+      "name": "char_embedding",
+      "type": "Embedding",
+      "output_shape": "(None, 128, 64)",
+      "parameters": 5824
+    },
+    {
+      "name": "bidirectional",
+      "type": "Bidirectional",
+      "output_shape": "(None, 128)",
+      "parameters": 66048
+    },
+    {
+      "name": "representation",
+      "type": "Dense",
+      "output_shape": "(None, 64)",
+      "parameters": 8256
+    },
+    {
+      "name": "dropout",
+      "type": "Dropout",
+      "output_shape": "(None, 64)",
+      "parameters": 0
+    },
+    {
+      "name": "malicious_probability",
+      "type": "Dense",
+      "output_shape": "(None, 1)",
+      "parameters": 65
+    }
+  ]
+}

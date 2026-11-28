@@ -1,0 +1,9 @@
+class_weight: balanced
+loss: squared_hinge
+dual: false
+max_iter: 5000
+candidates:
+  - {C: 1.0}
+  - {C: 0.01}
+  - {C: 0.1}
+  - {C: 10.0}

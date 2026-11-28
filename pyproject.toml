@@ -1,0 +1,10 @@
+[project]
+name = "safeurl-ai"
+version = "1.0.0"
+description = "Malicious URL detection with a hybrid data-driven framework"
+requires-python = ">=3.10,<3.13"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
+filterwarnings = ["ignore::DeprecationWarning"]

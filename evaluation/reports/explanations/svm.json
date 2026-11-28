@@ -1,0 +1,934 @@
+{
+ "model_id": "svm",
+ "model_name": "Linear SVM",
+ "generated_at": "2026-11-28T14:11:11+00:00",
+ "data": "validation partition",
+ "scope": "global (model-level) importance",
+ "permutation_importance": {
+  "samples": 4000,
+  "repeats": 3,
+  "metric": "drop in average precision",
+  "features": [
+   {
+    "feature": "num_path_segments",
+    "importance": 0.18870183148558414,
+    "std": 0.0033120157720146056
+   },
+   {
+    "feature": "path_entropy",
+    "importance": 0.18049114858669488,
+    "std": 0.004263040977501202
+   },
+   {
+    "feature": "hostname_length",
+    "importance": 0.12237824761638405,
+    "std": 0.006648143482181038
+   },
+   {
+    "feature": "host_token_count",
+    "importance": 0.10437064938178786,
+    "std": 0.002356758050933
+   },
+   {
+    "feature": "host_hyphen_count",
+    "importance": 0.09827940922389726,
+    "std": 0.0011244184456383496
+   },
+   {
+    "feature": "tld_length",
+    "importance": 0.08547863244342035,
+    "std": 0.004616474606791268
+   },
+   {
+    "feature": "digit_letter_switches",
+    "importance": 0.08430107209833582,
+    "std": 0.006321622118883501
+   },
+   {
+    "feature": "num_subdomains",
+    "importance": 0.08010543361548894,
+    "std": 0.0030792686544502106
+   },
+   {
+    "feature": "avg_token_length",
+    "importance": 0.06831742297036573,
+    "std": 0.0004972405445439067
+   },
+   {
+    "feature": "tld",
+    "importance": 0.06290732064302462,
+    "std": 0.0019058484935451396
+   },
+   {
+    "feature": "path_depth",
+    "importance": 0.056418610683389235,
+    "std": 0.0021857697584224977
+   },
+   {
+    "feature": "num_slashes",
+    "importance": 0.050774590362846185,
+    "std": 0.0004903667393597237
+   },
+   {
+    "feature": "url_entropy",
+    "importance": 0.04683356620311552,
+    "std": 0.0010486289256252093
+   },
+   {
+    "feature": "domain_length",
+    "importance": 0.04196928751098802,
+    "std": 0.0016823826042068394
+   },
+   {
+    "feature": "num_ampersands",
+    "importance": 0.041016969495052145,
+    "std": 0.0018106115056157532
+   },
+   {
+    "feature": "avg_segment_length",
+    "importance": 0.03624889051867016,
+    "std": 0.0022058078545676425
+   },
+   {
+    "feature": "subdomain_length",
+    "importance": 0.03328014562637527,
+    "std": 0.0021831894999513445
+   },
+   {
+    "feature": "query_length_ratio",
+    "importance": 0.029468911447508888,
+    "std": 0.0017911745563055368
+   },
+   {
+    "feature": "suspicious_keyword_count",
+    "importance": 0.026854264023651913,
+    "std": 0.004858629368439587
+   },
+   {
+    "feature": "host_digit_count",
+    "importance": 0.024899076837614015,
+    "std": 0.0010286025908476163
+   },
+   {
+    "feature": "has_file_extension",
+    "importance": 0.02484698350438319,
+    "std": 0.0006081725876496465
+   },
+   {
+    "feature": "query_entropy",
+    "importance": 0.021470389298838006,
+    "std": 0.00044696391333846566
+   },
+   {
+    "feature": "has_script_extension",
+    "importance": 0.020216391986514964,
+    "std": 0.0015245772625798895
+   },
+   {
+    "feature": "longest_token_length",
+    "importance": 0.020208797457130962,
+    "std": 0.0029277186884599632
+   },
+   {
+    "feature": "is_long_url",
+    "importance": 0.019789594453537673,
+    "std": 0.0023417482353453355
+   },
+   {
+    "feature": "num_special",
+    "importance": 0.018495602631954895,
+    "std": 0.0023997822169582353
+   },
+   {
+    "feature": "num_semicolons",
+    "importance": 0.015212984008357097,
+    "std": 0.00024045593157003367
+   },
+   {
+    "feature": "is_ip_host",
+    "importance": 0.01374535283863243,
+    "std": 5.5391080672052526e-05
+   },
+   {
+    "feature": "special_ratio",
+    "importance": 0.013410118576479335,
+    "std": 0.0020844572253083107
+   },
+   {
+    "feature": "num_repeated_delimiters",
+    "importance": 0.011531435826868774,
+    "std": 0.0011379858307411558
+   },
+   {
+    "feature": "has_punycode",
+    "importance": 0.00902464052744878,
+    "std": 0.0001478959565593657
+   },
+   {
+    "feature": "max_segment_length",
+    "importance": 0.008950305739747718,
+    "std": 0.0015445433627396254
+   },
+   {
+    "feature": "longest_host_label",
+    "importance": 0.007712176967469804,
+    "std": 0.0006001055342706533
+   },
+   {
+    "feature": "host_digit_ratio",
+    "importance": 0.007159427139026546,
+    "std": 0.0009676600834321558
+   },
+   {
+    "feature": "num_uppercase",
+    "importance": 0.006266591510922977,
+    "std": 0.00196492429910697
+   },
+   {
+    "feature": "digit_ratio",
+    "importance": 0.005689476101404948,
+    "std": 0.000693280804233174
+   },
+   {
+    "feature": "query_length",
+    "importance": 0.004920100535266998,
+    "std": 0.0015084150245410284
+   },
+   {
+    "feature": "num_encoded_chars",
+    "importance": 0.004098564985441218,
+    "std": 0.002929425936720299
+   },
+   {
+    "feature": "num_percent",
+    "importance": 0.004019194247711318,
+    "std": 0.0027866682504176267
+   },
+   {
+    "feature": "num_non_ascii",
+    "importance": 0.003705700719698187,
+    "std": 0.0003864758754759081
+   },
+   {
+    "feature": "tld_token_in_subdomain_or_path",
+    "importance": 0.0035500764365998805,
+    "std": 0.0002797203641535125
+   },
+   {
+    "feature": "num_at",
+    "importance": 0.0031781086675359096,
+    "std": 0.0008798452227930459
+   },
+   {
+    "feature": "num_dots",
+    "importance": 0.003005034486741387,
+    "std": 0.00048072049776061893
+   },
+   {
+    "feature": "num_digits",
+    "importance": 0.002766086862330671,
+    "std": 0.0005458641166363024
+   },
+   {
+    "feature": "num_lowercase",
+    "importance": 0.0025844201198795083,
+    "std": 0.001751328449892843
+   },
+   {
+    "feature": "num_query_params",
+    "importance": 0.0024981601812905283,
+    "std": 0.0004093136999310852
+   },
+   {
+    "feature": "is_shortener",
+    "importance": 0.002278595749527453,
+    "std": 0.0001669108447389
+   },
+   {
+    "feature": "num_underscores",
+    "importance": 0.0022138630177179395,
+    "std": 0.0010710785998439293
+   },
+   {
+    "feature": "max_char_repeat",
+    "importance": 0.002186695377577689,
+    "std": 0.0006200985073284745
+   },
+   {
+    "feature": "url_length",
+    "importance": 0.0017532360941885743,
+    "std": 0.0002801441860084638
+   },
+   {
+    "feature": "num_hash",
+    "importance": 0.0015777027310485137,
+    "std": 3.789428372585811e-05
+   },
+   {
+    "feature": "unique_char_ratio",
+    "importance": 0.0015675526654146399,
+    "std": 0.0004095364408760867
+   },
+   {
+    "feature": "num_letters",
+    "importance": 0.001275853073747224,
+    "std": 0.001782074797628693
+   },
+   {
+    "feature": "letter_to_digit_ratio",
+    "importance": 0.0011859925163684542,
+    "std": 0.00045362379280081626
+   },
+   {
+    "feature": "host_entropy",
+    "importance": 0.0010637891048107158,
+    "std": 0.00048432292844262825
+   },
+   {
+    "feature": "num_question_marks",
+    "importance": 0.0006463672017984479,
+    "std": 0.0012829309738932254
+   },
+   {
+    "feature": "num_equals",
+    "importance": 0.0004472325369172525,
+    "std": 0.00027274464444926766
+   },
+   {
+    "feature": "letter_ratio",
+    "importance": 0.00016206440501579747,
+    "std": 9.662587086369202e-05
+   },
+   {
+    "feature": "fragment_length",
+    "importance": 0.00016071805944269565,
+    "std": 7.640598251321944e-05
+   },
+   {
+    "feature": "has_executable_extension",
+    "importance": 4.150006818097e-05,
+    "std": 4.180816847542759e-05
+   },
+   {
+    "feature": "has_userinfo",
+    "importance": 3.5539567644127246e-05,
+    "std": 2.0455435954016034e-05
+   },
+   {
+    "feature": "has_port",
+    "importance": 0.0,
+    "std": 0.0
+   },
+   {
+    "feature": "has_url_encoding",
+    "importance": -3.555635746910202e-05,
+    "std": 2.0013506224867048e-05
+   },
+   {
+    "feature": "path_length",
+    "importance": -0.0001922033027467925,
+    "std": 0.00015425101657223772
+   },
+   {
+    "feature": "num_hyphens",
+    "importance": -0.00023102753827286548,
+    "std": 0.00017133314398151553
+   }
+  ]
+ },
+ "coefficients": [
+  {
+   "feature": "path_depth",
+   "importance": 0.7560428977540363,
+   "coefficient": -0.7560428977540363
+  },
+  {
+   "feature": "host_token_count",
+   "importance": 0.7002330113012708,
+   "coefficient": -0.7002330113012708
+  },
+  {
+   "feature": "num_path_segments",
+   "importance": 0.6843390279846843,
+   "coefficient": 0.6843390279846843
+  },
+  {
+   "feature": "digit_letter_switches",
+   "importance": 0.6829806552963248,
+   "coefficient": 0.6829806552963248
+  },
+  {
+   "feature": "num_special",
+   "importance": 0.45189932733348365,
+   "coefficient": -0.45189932733348365
+  },
+  {
+   "feature": "path_entropy",
+   "importance": 0.43060815973501526,
+   "coefficient": 0.43060815973501526
+  },
+  {
+   "feature": "avg_token_length",
+   "importance": 0.3924007084448594,
+   "coefficient": -0.3924007084448594
+  },
+  {
+   "feature": "hostname_length",
+   "importance": 0.3875488524045101,
+   "coefficient": 0.3875488524045101
+  },
+  {
+   "feature": "host_hyphen_count",
+   "importance": 0.3607318801317624,
+   "coefficient": 0.3607318801317624
+  },
+  {
+   "feature": "num_ampersands",
+   "importance": 0.33764279367169986,
+   "coefficient": 0.33764279367169986
+  },
+  {
+   "feature": "num_slashes",
+   "importance": 0.3317400837475474,
+   "coefficient": 0.3317400837475474
+  },
+  {
+   "feature": "tld_length",
+   "importance": 0.31704963809088893,
+   "coefficient": 0.31704963809088893
+  },
+  {
+   "feature": "num_subdomains",
+   "importance": 0.29716825338776104,
+   "coefficient": 0.29716825338776104
+  },
+  {
+   "feature": "max_segment_length",
+   "importance": 0.2597925724185683,
+   "coefficient": -0.2597925724185683
+  },
+  {
+   "feature": "query_length",
+   "importance": 0.2590697157303133,
+   "coefficient": -0.2590697157303133
+  },
+  {
+   "feature": "domain_length",
+   "importance": 0.25634176101678036,
+   "coefficient": 0.25634176101678036
+  },
+  {
+   "feature": "has_file_extension",
+   "importance": 0.25085230762031335,
+   "coefficient": -0.25085230762031335
+  },
+  {
+   "feature": "query_entropy",
+   "importance": 0.2426287492473147,
+   "coefficient": -0.2426287492473147
+  },
+  {
+   "feature": "url_entropy",
+   "importance": 0.24134738216015966,
+   "coefficient": 0.24134738216015966
+  },
+  {
+   "feature": "num_semicolons",
+   "importance": 0.23413406259158398,
+   "coefficient": -0.23413406259158398
+  },
+  {
+   "feature": "query_length_ratio",
+   "importance": 0.20874802066469417,
+   "coefficient": 0.20874802066469417
+  },
+  {
+   "feature": "longest_token_length",
+   "importance": 0.20696042877363177,
+   "coefficient": 0.20696042877363177
+  },
+  {
+   "feature": "avg_segment_length",
+   "importance": 0.18834674329962936,
+   "coefficient": 0.18834674329962936
+  },
+  {
+   "feature": "suspicious_keyword_count",
+   "importance": 0.1831823927224111,
+   "coefficient": 0.1831823927224111
+  },
+  {
+   "feature": "is_long_url",
+   "importance": 0.18300466408110905,
+   "coefficient": 0.18300466408110905
+  },
+  {
+   "feature": "host_digit_count",
+   "importance": 0.1817933673377061,
+   "coefficient": 0.1817933673377061
+  },
+  {
+   "feature": "tld=edu",
+   "importance": 0.17881241210162363,
+   "coefficient": -0.17881241210162363
+  },
+  {
+   "feature": "subdomain_length",
+   "importance": 0.17661588920831514,
+   "coefficient": 0.17661588920831514
+  },
+  {
+   "feature": "num_encoded_chars",
+   "importance": 0.1659483462114701,
+   "coefficient": 0.1659483462114701
+  },
+  {
+   "feature": "num_lowercase",
+   "importance": 0.16322459361327504,
+   "coefficient": -0.16322459361327504
+  },
+  {
+   "feature": "num_percent",
+   "importance": 0.16176631137860292,
+   "coefficient": 0.16176631137860292
+  },
+  {
+   "feature": "has_script_extension",
+   "importance": 0.1483864501066566,
+   "coefficient": 0.1483864501066566
+  },
+  {
+   "feature": "num_repeated_delimiters",
+   "importance": 0.14243434890952283,
+   "coefficient": 0.14243434890952283
+  },
+  {
+   "feature": "tld=other",
+   "importance": 0.13684818592456793,
+   "coefficient": 0.13684818592456793
+  },
+  {
+   "feature": "special_ratio",
+   "importance": 0.12653986511820348,
+   "coefficient": 0.12653986511820348
+  },
+  {
+   "feature": "is_ip_host",
+   "importance": 0.12542921886369973,
+   "coefficient": 0.12542921886369973
+  },
+  {
+   "feature": "num_uppercase",
+   "importance": 0.12207075594204013,
+   "coefficient": 0.12207075594204013
+  },
+  {
+   "feature": "has_punycode",
+   "importance": 0.11591299498357174,
+   "coefficient": -0.11591299498357174
+  },
+  {
+   "feature": "longest_host_label",
+   "importance": 0.11250830154887947,
+   "coefficient": -0.11250830154887947
+  },
+  {
+   "feature": "digit_ratio",
+   "importance": 0.10897391001689528,
+   "coefficient": -0.10897391001689528
+  },
+  {
+   "feature": "num_letters",
+   "importance": 0.10745346485413391,
+   "coefficient": -0.10745346485413391
+  },
+  {
+   "feature": "host_digit_ratio",
+   "importance": 0.10572241828302634,
+   "coefficient": 0.10572241828302634
+  },
+  {
+   "feature": "url_length",
+   "importance": 0.10513788099512779,
+   "coefficient": -0.10513788099512779
+  },
+  {
+   "feature": "tld=de",
+   "importance": 0.102777332539764,
+   "coefficient": -0.102777332539764
+  },
+  {
+   "feature": "num_underscores",
+   "importance": 0.09971929856197599,
+   "coefficient": -0.09971929856197599
+  },
+  {
+   "feature": "tld=xyz",
+   "importance": 0.08762835632052698,
+   "coefficient": 0.08762835632052698
+  },
+  {
+   "feature": "tld=top",
+   "importance": 0.0835409008146149,
+   "coefficient": 0.0835409008146149
+  },
+  {
+   "feature": "tld_token_in_subdomain_or_path",
+   "importance": 0.07560490707756565,
+   "coefficient": 0.07560490707756565
+  },
+  {
+   "feature": "tld=uk",
+   "importance": 0.07462515546244107,
+   "coefficient": -0.07462515546244107
+  },
+  {
+   "feature": "tld=cn",
+   "importance": 0.07383394060511414,
+   "coefficient": 0.07383394060511414
+  },
+  {
+   "feature": "num_digits",
+   "importance": 0.07303882998963153,
+   "coefficient": 0.07303882998963153
+  },
+  {
+   "feature": "num_question_marks",
+   "importance": 0.0707980106197492,
+   "coefficient": 0.0707980106197492
+  },
+  {
+   "feature": "tld=app",
+   "importance": 0.06988730410507242,
+   "coefficient": 0.06988730410507242
+  },
+  {
+   "feature": "is_shortener",
+   "importance": 0.061102274371581486,
+   "coefficient": 0.061102274371581486
+  },
+  {
+   "feature": "num_query_params",
+   "importance": 0.05944695078171583,
+   "coefficient": -0.05944695078171583
+  },
+  {
+   "feature": "tld=co",
+   "importance": 0.05539541949429104,
+   "coefficient": 0.05539541949429104
+  },
+  {
+   "feature": "num_at",
+   "importance": 0.05515094364054834,
+   "coefficient": 0.05515094364054834
+  },
+  {
+   "feature": "tld=fr",
+   "importance": 0.05363368409604188,
+   "coefficient": -0.05363368409604188
+  },
+  {
+   "feature": "num_dots",
+   "importance": 0.052934680964360444,
+   "coefficient": 0.052934680964360444
+  },
+  {
+   "feature": "path_length",
+   "importance": 0.05014885904272755,
+   "coefficient": -0.05014885904272755
+  },
+  {
+   "feature": "num_non_ascii",
+   "importance": 0.04787639105210519,
+   "coefficient": 0.04787639105210519
+  },
+  {
+   "feature": "tld=tr",
+   "importance": 0.046444527366437637,
+   "coefficient": -0.046444527366437637
+  },
+  {
+   "feature": "max_char_repeat",
+   "importance": 0.0452680541840022,
+   "coefficient": 0.0452680541840022
+  },
+  {
+   "feature": "unique_char_ratio",
+   "importance": 0.0412224740726987,
+   "coefficient": -0.0412224740726987
+  },
+  {
+   "feature": "tld=in",
+   "importance": 0.03995698136758206,
+   "coefficient": 0.03995698136758206
+  },
+  {
+   "feature": "host_entropy",
+   "importance": 0.03917890663136477,
+   "coefficient": -0.03917890663136477
+  },
+  {
+   "feature": "letter_ratio",
+   "importance": 0.03603352685000562,
+   "coefficient": 0.03603352685000562
+  },
+  {
+   "feature": "tld=jp",
+   "importance": 0.03525603417419109,
+   "coefficient": -0.03525603417419109
+  },
+  {
+   "feature": "tld=br",
+   "importance": 0.029147432562625274,
+   "coefficient": 0.029147432562625274
+  },
+  {
+   "feature": "tld=ru",
+   "importance": 0.02706274415141558,
+   "coefficient": 0.02706274415141558
+  },
+  {
+   "feature": "letter_to_digit_ratio",
+   "importance": 0.027048942985475326,
+   "coefficient": 0.027048942985475326
+  },
+  {
+   "feature": "has_port",
+   "importance": 0.02419656310550852,
+   "coefficient": 0.02419656310550852
+  },
+  {
+   "feature": "tld=au",
+   "importance": 0.024022191613312878,
+   "coefficient": -0.024022191613312878
+  },
+  {
+   "feature": "tld=org",
+   "importance": 0.023156451790570732,
+   "coefficient": -0.023156451790570732
+  },
+  {
+   "feature": "num_equals",
+   "importance": 0.02253846419909371,
+   "coefficient": 0.02253846419909371
+  },
+  {
+   "feature": "fragment_length",
+   "importance": 0.022510821436938583,
+   "coefficient": -0.022510821436938583
+  },
+  {
+   "feature": "tld=ca",
+   "importance": 0.022294228565571478,
+   "coefficient": -0.022294228565571478
+  },
+  {
+   "feature": "num_hash",
+   "importance": 0.021944711482621115,
+   "coefficient": 0.021944711482621115
+  },
+  {
+   "feature": "tld=it",
+   "importance": 0.018741220025875194,
+   "coefficient": -0.018741220025875194
+  },
+  {
+   "feature": "tld=es",
+   "importance": 0.016876901087300864,
+   "coefficient": 0.016876901087300864
+  },
+  {
+   "feature": "tld=nl",
+   "importance": 0.015672154757796382,
+   "coefficient": -0.015672154757796382
+  },
+  {
+   "feature": "has_url_encoding",
+   "importance": 0.01498577478670111,
+   "coefficient": -0.01498577478670111
+  },
+  {
+   "feature": "tld=net",
+   "importance": 0.014287433735793624,
+   "coefficient": -0.014287433735793624
+  },
+  {
+   "feature": "tld=info",
+   "importance": 0.014056891202863119,
+   "coefficient": 0.014056891202863119
+  },
+  {
+   "feature": "tld=io",
+   "importance": 0.013151841303385831,
+   "coefficient": 0.013151841303385831
+  },
+  {
+   "feature": "tld=cz",
+   "importance": 0.012552618509798,
+   "coefficient": -0.012552618509798
+  },
+  {
+   "feature": "tld=us",
+   "importance": 0.012321354163484614,
+   "coefficient": 0.012321354163484614
+  },
+  {
+   "feature": "tld=ch",
+   "importance": 0.011905773802111679,
+   "coefficient": -0.011905773802111679
+  },
+  {
+   "feature": "tld=com",
+   "importance": 0.009714317704774083,
+   "coefficient": -0.009714317704774083
+  },
+  {
+   "feature": "tld=dk",
+   "importance": 0.008924786430536912,
+   "coefficient": -0.008924786430536912
+  },
+  {
+   "feature": "num_hyphens",
+   "importance": 0.007348926544900134,
+   "coefficient": 0.007348926544900134
+  },
+  {
+   "feature": "has_executable_extension",
+   "importance": 0.006654583350834111,
+   "coefficient": 0.006654583350834111
+  },
+  {
+   "feature": "tld=ua",
+   "importance": 0.0027805177048202396,
+   "coefficient": 0.0027805177048202396
+  },
+  {
+   "feature": "tld=pl",
+   "importance": 0.00276618405835008,
+   "coefficient": -0.00276618405835008
+  },
+  {
+   "feature": "has_userinfo",
+   "importance": 0.0008129029887429774,
+   "coefficient": 0.0008129029887429774
+  }
+ ],
+ "example_local_explanation": {
+  "url": "paypal.com.account-verify.example.net/login/confirm.php?id=12345",
+  "model_id": "svm",
+  "source": "model-derived",
+  "features": [
+   {
+    "feature": "suspicious_keyword_count",
+    "value": 5.0,
+    "attribution": 2.7818656166134175,
+    "direction": "towards malicious",
+    "description": "Suspicious keyword hits"
+   },
+   {
+    "feature": "host_token_count",
+    "value": 6.0,
+    "attribution": -2.5689189573769973,
+    "direction": "towards benign",
+    "description": "Hostname tokens"
+   },
+   {
+    "feature": "num_subdomains",
+    "value": 3.0,
+    "attribution": 1.5358402756132448,
+    "direction": "towards malicious",
+    "description": "Subdomain labels"
+   },
+   {
+    "feature": "query_entropy",
+    "value": 3.0,
+    "attribution": -1.083932418727587,
+    "direction": "towards benign",
+    "description": "Query character entropy"
+   },
+   {
+    "feature": "hostname_length",
+    "value": 37.0,
+    "attribution": 1.0562317294314358,
+    "direction": "towards malicious",
+    "description": "Hostname length"
+   },
+   {
+    "feature": "path_entropy",
+    "value": 3.6143693923950195,
+    "attribution": 0.878424819025252,
+    "direction": "towards malicious",
+    "description": "Path character entropy"
+   },
+   {
+    "feature": "tld_token_in_subdomain_or_path",
+    "value": 1.0,
+    "attribution": 0.8108049752814155,
+    "direction": "towards malicious",
+    "description": "A common TLD appears inside the subdomain or path"
+   },
+   {
+    "feature": "subdomain_length",
+    "value": 25.0,
+    "attribution": 0.8095571465431363,
+    "direction": "towards malicious",
+    "description": "Subdomain length"
+   },
+   {
+    "feature": "has_script_extension",
+    "value": 1.0,
+    "attribution": 0.7698578016726112,
+    "direction": "towards malicious",
+    "description": "Server script extension"
+   },
+   {
+    "feature": "num_special",
+    "value": 10.0,
+    "attribution": -0.762856686524153,
+    "direction": "towards benign",
+    "description": "Special characters"
+   },
+   {
+    "feature": "has_file_extension",
+    "value": 1.0,
+    "attribution": -0.7431179282403181,
+    "direction": "towards benign",
+    "description": "Last segment has a file extension"
+   },
+   {
+    "feature": "path_depth",
+    "value": 2.0,
+    "attribution": -0.6470016634789988,
+    "direction": "towards benign",
+    "description": "Path depth"
+   },
+   {
+    "feature": "num_path_segments",
+    "value": 2.0,
+    "attribution": 0.6263940796285719,
+    "direction": "towards malicious",
+    "description": "Non-empty path segments"
+   },
+   {
+    "feature": "url_entropy",
+    "value": 4.582358360290527,
+    "attribution": 0.5281860814466361,
+    "direction": "towards malicious",
+    "description": "URL character entropy"
+   },
+   {
+    "feature": "host_hyphen_count",
+    "value": 1.0,
+    "attribution": 0.48269484008846336,
+    "direction": "towards malicious",
+    "description": "Hyphens in hostname"
+   }
+  ],
+  "characters": [],
+  "segments": [],
+  "method": "Linear coefficient x standardised feature value",
+  "unit": "SVM margin",
+  "base_value": -0.19419534960036058
+ },
+ "seconds": 0.6
+}

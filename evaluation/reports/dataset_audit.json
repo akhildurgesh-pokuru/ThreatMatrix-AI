@@ -1,0 +1,3411 @@
+{
+ "train": {
+  "rows": 6728848,
+  "columns": 60,
+  "column_types": {
+   "url": "VARCHAR",
+   "label": "DOUBLE",
+   "source": "VARCHAR",
+   "url_has_login": "DOUBLE",
+   "url_has_client": "DOUBLE",
+   "url_has_server": "DOUBLE",
+   "url_has_admin": "DOUBLE",
+   "url_has_ip": "DOUBLE",
+   "url_isshorted": "DOUBLE",
+   "url_len": "DOUBLE",
+   "url_entropy": "DOUBLE",
+   "url_hamming_1": "DOUBLE",
+   "url_hamming_00": "DOUBLE",
+   "url_hamming_10": "DOUBLE",
+   "url_hamming_01": "DOUBLE",
+   "url_hamming_11": "DOUBLE",
+   "url_2bentropy": "DOUBLE",
+   "url_3bentropy": "DOUBLE",
+   "url_count_dot": "DOUBLE",
+   "url_count_https": "DOUBLE",
+   "url_count_http": "DOUBLE",
+   "url_count_perc": "DOUBLE",
+   "url_count_hyphen": "DOUBLE",
+   "url_count_www": "DOUBLE",
+   "url_count_atrate": "DOUBLE",
+   "url_count_hash": "DOUBLE",
+   "url_count_semicolon": "DOUBLE",
+   "url_count_underscore": "DOUBLE",
+   "url_count_ques": "DOUBLE",
+   "url_count_equal": "DOUBLE",
+   "url_count_amp": "DOUBLE",
+   "url_count_letter": "DOUBLE",
+   "url_count_digit": "DOUBLE",
+   "url_count_sensitive_financial_words": "DOUBLE",
+   "url_count_sensitive_words": "DOUBLE",
+   "url_nunique_chars_ratio": "DOUBLE",
+   "path_len": "DOUBLE",
+   "path_count_no_of_dir": "DOUBLE",
+   "path_count_no_of_embed": "DOUBLE",
+   "path_count_zero": "DOUBLE",
+   "path_count_pertwent": "DOUBLE",
+   "path_has_any_sensitive_words": "DOUBLE",
+   "path_count_lower": "DOUBLE",
+   "path_count_upper": "DOUBLE",
+   "path_count_nonascii": "DOUBLE",
+   "path_has_singlechardir": "DOUBLE",
+   "path_has_upperdir": "DOUBLE",
+   "query_len": "DOUBLE",
+   "query_count_components": "DOUBLE",
+   "pdomain_len": "DOUBLE",
+   "pdomain_count_hyphen": "DOUBLE",
+   "pdomain_count_atrate": "DOUBLE",
+   "pdomain_count_non_alphanum": "DOUBLE",
+   "pdomain_count_digit": "DOUBLE",
+   "tld_len": "DOUBLE",
+   "tld": "VARCHAR",
+   "tld_is_sus": "DOUBLE",
+   "pdomain_min_distance": "DOUBLE",
+   "subdomain_len": "DOUBLE",
+   "subdomain_count_dot": "DOUBLE"
+  },
+  "csv": {
+   "encoding": "UTF-8",
+   "delimiter": ",",
+   "bytes": 1958146989,
+   "fingerprint": "c8f006add055e086"
+  },
+  "labels": {
+   "0": 5283175,
+   "1": 1445673
+  },
+  "missing": {
+   "url": 0,
+   "label": 0,
+   "source": 0,
+   "url_has_login": 0,
+   "url_has_client": 0,
+   "url_has_server": 0,
+   "url_has_admin": 0,
+   "url_has_ip": 0,
+   "url_isshorted": 0,
+   "url_len": 0,
+   "url_entropy": 0,
+   "url_hamming_1": 0,
+   "url_hamming_00": 0,
+   "url_hamming_10": 0,
+   "url_hamming_01": 0,
+   "url_hamming_11": 0,
+   "url_2bentropy": 0,
+   "url_3bentropy": 0,
+   "url_count_dot": 0,
+   "url_count_https": 0,
+   "url_count_http": 0,
+   "url_count_perc": 0,
+   "url_count_hyphen": 0,
+   "url_count_www": 0,
+   "url_count_atrate": 0,
+   "url_count_hash": 0,
+   "url_count_semicolon": 0,
+   "url_count_underscore": 0,
+   "url_count_ques": 0,
+   "url_count_equal": 0,
+   "url_count_amp": 0,
+   "url_count_letter": 0,
+   "url_count_digit": 0,
+   "url_count_sensitive_financial_words": 0,
+   "url_count_sensitive_words": 0,
+   "url_nunique_chars_ratio": 0,
+   "path_len": 0,
+   "path_count_no_of_dir": 0,
+   "path_count_no_of_embed": 0,
+   "path_count_zero": 0,
+   "path_count_pertwent": 0,
+   "path_has_any_sensitive_words": 0,
+   "path_count_lower": 0,
+   "path_count_upper": 0,
+   "path_count_nonascii": 0,
+   "path_has_singlechardir": 0,
+   "path_has_upperdir": 0,
+   "query_len": 0,
+   "query_count_components": 0,
+   "pdomain_len": 0,
+   "pdomain_count_hyphen": 0,
+   "pdomain_count_atrate": 0,
+   "pdomain_count_non_alphanum": 0,
+   "pdomain_count_digit": 0,
+   "tld_len": 0,
+   "tld": 0,
+   "tld_is_sus": 0,
+   "pdomain_min_distance": 0,
+   "subdomain_len": 0,
+   "subdomain_count_dot": 0
+  },
+  "non_finite": {
+   "url_has_login": 0,
+   "url_has_client": 0,
+   "url_has_server": 0,
+   "url_has_admin": 0,
+   "url_has_ip": 0,
+   "url_isshorted": 0,
+   "url_len": 0,
+   "url_entropy": 0,
+   "url_hamming_1": 0,
+   "url_hamming_00": 0,
+   "url_hamming_10": 0,
+   "url_hamming_01": 0,
+   "url_hamming_11": 0,
+   "url_2bentropy": 0,
+   "url_3bentropy": 0,
+   "url_count_dot": 0,
+   "url_count_https": 0,
+   "url_count_http": 0,
+   "url_count_perc": 0,
+   "url_count_hyphen": 0,
+   "url_count_www": 0,
+   "url_count_atrate": 0,
+   "url_count_hash": 0,
+   "url_count_semicolon": 0,
+   "url_count_underscore": 0,
+   "url_count_ques": 0,
+   "url_count_equal": 0,
+   "url_count_amp": 0,
+   "url_count_letter": 0,
+   "url_count_digit": 0,
+   "url_count_sensitive_financial_words": 0,
+   "url_count_sensitive_words": 0,
+   "url_nunique_chars_ratio": 0,
+   "path_len": 0,
+   "path_count_no_of_dir": 0,
+   "path_count_no_of_embed": 0,
+   "path_count_zero": 0,
+   "path_count_pertwent": 0,
+   "path_has_any_sensitive_words": 0,
+   "path_count_lower": 0,
+   "path_count_upper": 0,
+   "path_count_nonascii": 0,
+   "path_has_singlechardir": 0,
+   "path_has_upperdir": 0,
+   "query_len": 0,
+   "query_count_components": 0,
+   "pdomain_len": 0,
+   "pdomain_count_hyphen": 0,
+   "pdomain_count_atrate": 0,
+   "pdomain_count_non_alphanum": 0,
+   "pdomain_count_digit": 0,
+   "tld_len": 0,
+   "tld_is_sus": 0,
+   "pdomain_min_distance": 0,
+   "subdomain_len": 0,
+   "subdomain_count_dot": 0
+  },
+  "negative_values": {
+   "url_has_login": 0,
+   "url_has_client": 0,
+   "url_has_server": 0,
+   "url_has_admin": 0,
+   "url_has_ip": 0,
+   "url_isshorted": 0,
+   "url_len": 0,
+   "url_entropy": 0,
+   "url_hamming_1": 0,
+   "url_hamming_00": 0,
+   "url_hamming_10": 0,
+   "url_hamming_01": 0,
+   "url_hamming_11": 0,
+   "url_2bentropy": 0,
+   "url_3bentropy": 0,
+   "url_count_dot": 0,
+   "url_count_https": 0,
+   "url_count_http": 0,
+   "url_count_perc": 0,
+   "url_count_hyphen": 0,
+   "url_count_www": 0,
+   "url_count_atrate": 0,
+   "url_count_hash": 0,
+   "url_count_semicolon": 0,
+   "url_count_underscore": 0,
+   "url_count_ques": 0,
+   "url_count_equal": 0,
+   "url_count_amp": 0,
+   "url_count_letter": 0,
+   "url_count_digit": 0,
+   "url_count_sensitive_financial_words": 0,
+   "url_count_sensitive_words": 0,
+   "url_nunique_chars_ratio": 0,
+   "path_len": 0,
+   "path_count_no_of_dir": 0,
+   "path_count_no_of_embed": 0,
+   "path_count_zero": 0,
+   "path_count_pertwent": 0,
+   "path_has_any_sensitive_words": 0,
+   "path_count_lower": 0,
+   "path_count_upper": 0,
+   "path_count_nonascii": 0,
+   "path_has_singlechardir": 0,
+   "path_has_upperdir": 0,
+   "query_len": 0,
+   "query_count_components": 0,
+   "pdomain_len": 0,
+   "pdomain_count_hyphen": 0,
+   "pdomain_count_atrate": 0,
+   "pdomain_count_non_alphanum": 0,
+   "pdomain_count_digit": 0,
+   "tld_len": 0,
+   "tld_is_sus": 0,
+   "pdomain_min_distance": 0,
+   "subdomain_len": 0,
+   "subdomain_count_dot": 0
+  },
+  "numeric_stats": {
+   "url_has_login": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.015629867103551753,
+    "std": 0.12403860027377164,
+    "most_common_value_share": 0.9843701328964483
+   },
+   "url_has_client": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.002001531317099153,
+    "std": 0.04469368176247966,
+    "most_common_value_share": 0.9979984686829009
+   },
+   "url_has_server": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.002242137138481951,
+    "std": 0.047298096785538944,
+    "most_common_value_share": 0.997757862861518
+   },
+   "url_has_admin": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.003648915832249443,
+    "std": 0.06029594717307751,
+    "most_common_value_share": 0.9963510841677505
+   },
+   "url_has_ip": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.0036193416763166592,
+    "std": 0.060051994489331836,
+    "most_common_value_share": 0.9963806583236834
+   },
+   "url_isshorted": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.050412789826728144,
+    "std": 0.2187952020694563,
+    "most_common_value_share": 0.9495872101732719
+   },
+   "url_len": {
+    "min": 2.0,
+    "max": 8394.0,
+    "mean": 23.75615261334481,
+    "std": 33.378579431498764,
+    "most_common_value_share": 0.060957091020632355
+   },
+   "url_entropy": {
+    "min": -0.0,
+    "max": 5.378801066493764,
+    "mean": 3.5268057284888368,
+    "std": 0.4597843177104677,
+    "most_common_value_share": 0.014491930862459666
+   },
+   "url_hamming_1": {
+    "min": 0.2777777777777778,
+    "max": 0.7350746268656716,
+    "mean": 0.5344583942014985,
+    "std": 0.028116456316870604,
+    "most_common_value_share": 0.04230025704251307
+   },
+   "url_hamming_00": {
+    "min": 0.0,
+    "max": 0.35,
+    "mean": 0.11032416530031534,
+    "std": 0.0218244928838281,
+    "most_common_value_share": 0.09258761678076247
+   },
+   "url_hamming_10": {
+    "min": 0.125,
+    "max": 0.390625,
+    "mean": 0.2033504124007633,
+    "std": 0.01498828303033872,
+    "most_common_value_share": 0.05923019809631604
+   },
+   "url_hamming_01": {
+    "min": 0.125,
+    "max": 0.375,
+    "mean": 0.276149128429496,
+    "std": 0.014427405417698306,
+    "most_common_value_share": 0.04969379602570901
+   },
+   "url_hamming_11": {
+    "min": 0.0494995648389904,
+    "max": 0.3579545454545455,
+    "mean": 0.19285513022184742,
+    "std": 0.02056325051851092,
+    "most_common_value_share": 0.06611800415167648
+   },
+   "url_2bentropy": {
+    "min": 1.4201640580223245,
+    "max": 1.9014854935649,
+    "mean": 1.7827057588688837,
+    "std": 0.02350255435317969,
+    "most_common_value_share": 0.0007925576562288225
+   },
+   "url_3bentropy": {
+    "min": 1.7028195311147831,
+    "max": 2.7803682311299363,
+    "mean": 2.3450169674158983,
+    "std": 0.044347558240852576,
+    "most_common_value_share": 9.18433586254289e-05
+   },
+   "url_count_dot": {
+    "min": 0.0,
+    "max": 211.0,
+    "mean": 1.5122065470939454,
+    "std": 0.9740443083333012,
+    "most_common_value_share": 0.6386430485574945
+   },
+   "url_count_https": {
+    "min": 0.0,
+    "max": 6.0,
+    "mean": 0.0016996965899660685,
+    "std": 0.0459956677056896,
+    "most_common_value_share": 0.9984223153799878
+   },
+   "url_count_http": {
+    "min": 0.0,
+    "max": 15.0,
+    "mean": 0.002609807800681484,
+    "std": 0.07327344443800402,
+    "most_common_value_share": 0.9980553877870327
+   },
+   "url_count_perc": {
+    "min": 0.0,
+    "max": 594.0,
+    "mean": 0.018765173473973554,
+    "std": 1.7498104246606152,
+    "most_common_value_share": 0.9972363768656982
+   },
+   "url_count_hyphen": {
+    "min": 0.0,
+    "max": 142.0,
+    "mean": 0.28042259239620215,
+    "std": 0.7769019744088831,
+    "most_common_value_share": 0.8079142224642316
+   },
+   "url_count_www": {
+    "min": 0.0,
+    "max": 19.0,
+    "mean": 0.005354408362322941,
+    "std": 0.07514680175997197,
+    "most_common_value_share": 0.9947646313306527
+   },
+   "url_count_atrate": {
+    "min": 0.0,
+    "max": 14.0,
+    "mean": 0.002390453759692595,
+    "std": 0.061471435588220415,
+    "most_common_value_share": 0.997930106312403
+   },
+   "url_count_hash": {
+    "min": 0.0,
+    "max": 8.0,
+    "mean": 0.001038364962323417,
+    "std": 0.03408555655866102,
+    "most_common_value_share": 0.9989880883027823
+   },
+   "url_count_semicolon": {
+    "min": 0.0,
+    "max": 28.0,
+    "mean": 0.0037563636450102605,
+    "std": 0.10217477718148091,
+    "most_common_value_share": 0.9978803206730186
+   },
+   "url_count_underscore": {
+    "min": 0.0,
+    "max": 136.0,
+    "mean": 0.04301687302194967,
+    "std": 0.5919537582707219,
+    "most_common_value_share": 0.9762795949618717
+   },
+   "url_count_ques": {
+    "min": 0.0,
+    "max": 47.0,
+    "mean": 0.026880084079771157,
+    "std": 0.16914833669035637,
+    "most_common_value_share": 0.9740983895014421
+   },
+   "url_count_equal": {
+    "min": 0.0,
+    "max": 291.0,
+    "mean": 0.05232470699293549,
+    "std": 0.47748177013862786,
+    "most_common_value_share": 0.9747882549880752
+   },
+   "url_count_amp": {
+    "min": 0.0,
+    "max": 130.0,
+    "mean": 0.023861736808440316,
+    "std": 0.3158906054872301,
+    "most_common_value_share": 0.9890276909212394
+   },
+   "url_count_letter": {
+    "min": 0.0,
+    "max": 8270.0,
+    "mean": 19.597439413106077,
+    "std": 22.41518522133475,
+    "most_common_value_share": 0.06373735890601184
+   },
+   "url_count_digit": {
+    "min": 0.0,
+    "max": 1920.0,
+    "mean": 1.5637131348486397,
+    "std": 9.699104804160527,
+    "most_common_value_share": 0.8232788138474818
+   },
+   "url_count_sensitive_financial_words": {
+    "min": 0.0,
+    "max": 9.0,
+    "mean": 0.012979190494420442,
+    "std": 0.12187159387048385,
+    "most_common_value_share": 0.9879121953713325
+   },
+   "url_count_sensitive_words": {
+    "min": 0.0,
+    "max": 134.0,
+    "mean": 0.08175114075990422,
+    "std": 0.5461299784861435,
+    "most_common_value_share": 0.9382363816213414
+   },
+   "url_nunique_chars_ratio": {
+    "min": 0.0033259423503325,
+    "max": 1.0,
+    "mean": 0.6888611483603843,
+    "std": 0.15516331958827026,
+    "most_common_value_share": 0.04807732319113168
+   },
+   "path_len": {
+    "min": 0.0,
+    "max": 8060.0,
+    "mean": 1.6159138978915857,
+    "std": 6.601307876119206,
+    "most_common_value_share": 0.8088056083299846
+   },
+   "path_count_no_of_dir": {
+    "min": 0.0,
+    "max": 136.0,
+    "mean": 0.5961362182649987,
+    "std": 1.6038375278504042,
+    "most_common_value_share": 0.7043797095728719
+   },
+   "path_count_no_of_embed": {
+    "min": 0.0,
+    "max": 6.0,
+    "mean": 0.00029009423306931587,
+    "std": 0.01776433675703994,
+    "most_common_value_share": 0.9997180795286207
+   },
+   "path_count_zero": {
+    "min": 0.0,
+    "max": 536.0,
+    "mean": 0.151597866380694,
+    "std": 1.8170052978015132,
+    "most_common_value_share": 0.9323725249849603
+   },
+   "path_count_pertwent": {
+    "min": 0.0,
+    "max": 536.0,
+    "mean": 0.01103368659835978,
+    "std": 1.6565003611744151,
+    "most_common_value_share": 0.9985221838864543
+   },
+   "path_has_any_sensitive_words": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.06048806571347726,
+    "std": 0.23838888317142531,
+    "most_common_value_share": 0.9395119342865228
+   },
+   "path_count_lower": {
+    "min": 0.0,
+    "max": 3224.0,
+    "mean": 18.327437921023034,
+    "std": 16.082279439344415,
+    "most_common_value_share": 0.06400337769555799
+   },
+   "path_count_upper": {
+    "min": 0.0,
+    "max": 437.0,
+    "mean": 0.15916424327017045,
+    "std": 2.0952483468848824,
+    "most_common_value_share": 0.9706374701880619
+   },
+   "path_count_nonascii": {
+    "min": 0.0,
+    "max": 176.0,
+    "mean": 0.0014223831479028802,
+    "std": 0.09190983193255754,
+    "most_common_value_share": 0.9986547474396806
+   },
+   "path_has_singlechardir": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.0073236904742089584,
+    "std": 0.08526461183895045,
+    "most_common_value_share": 0.992676309525791
+   },
+   "path_has_upperdir": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.007015613965421719,
+    "std": 0.08346493351168338,
+    "most_common_value_share": 0.9929843860345783
+   },
+   "query_len": {
+    "min": 0.0,
+    "max": 8367.0,
+    "mean": 1.763952313977073,
+    "std": 18.971648478108644,
+    "most_common_value_share": 0.9742272377084458
+   },
+   "query_count_components": {
+    "min": 0.0,
+    "max": 131.0,
+    "mean": 0.048465948406027304,
+    "std": 0.4018623668013901,
+    "most_common_value_share": 0.9742272377084458
+   },
+   "pdomain_len": {
+    "min": 0.0,
+    "max": 58.0,
+    "mean": 7.831949837475895e-05,
+    "std": 0.04065376341456206,
+    "most_common_value_share": 0.999995244356835
+   },
+   "pdomain_count_hyphen": {
+    "min": 0.0,
+    "max": 2.0,
+    "mean": 8.91683093450766e-07,
+    "std": 0.0012190724728193558,
+    "most_common_value_share": 0.9999994055446043
+   },
+   "pdomain_count_atrate": {
+    "min": 0.0,
+    "max": 2.0,
+    "mean": 2.97227697816922e-07,
+    "std": 0.0007710092783420572,
+    "most_common_value_share": 0.9999998513861511
+   },
+   "pdomain_count_non_alphanum": {
+    "min": 0.0,
+    "max": 5.0,
+    "mean": 1.2632177157219186e-05,
+    "std": 0.006058668261960694,
+    "most_common_value_share": 0.999995244356835
+   },
+   "pdomain_count_digit": {
+    "min": 0.0,
+    "max": 11.0,
+    "mean": 2.6156037407889135e-05,
+    "std": 0.01608065337486103,
+    "most_common_value_share": 0.9999971763368707
+   },
+   "tld_len": {
+    "min": 2.0,
+    "max": 29.0,
+    "mean": 3.102813289882607,
+    "std": 1.1285917106713066,
+    "most_common_value_share": 0.6210820931012262
+   },
+   "tld_is_sus": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.08032742008736117,
+    "std": 0.27179942176073246,
+    "most_common_value_share": 0.9196725799126388
+   },
+   "pdomain_min_distance": {
+    "min": 0.0,
+    "max": 61.0,
+    "mean": 6.647128304874772,
+    "std": 3.7701861106089885,
+    "most_common_value_share": 0.12920725806259853
+   },
+   "subdomain_len": {
+    "min": 0.0,
+    "max": 237.0,
+    "mean": 2.2723180847598283,
+    "std": 6.3717369175965795,
+    "most_common_value_share": 0.8123778394161972
+   },
+   "subdomain_count_dot": {
+    "min": 0.0,
+    "max": 37.0,
+    "mean": 0.04740573720791434,
+    "std": 0.3166550063032339,
+    "most_common_value_share": 0.9669656678230806
+   }
+  },
+  "constant_columns": [],
+  "near_constant_columns": [
+   "url_has_client",
+   "url_has_server",
+   "url_has_admin",
+   "url_has_ip",
+   "url_count_https",
+   "url_count_http",
+   "url_count_perc",
+   "url_count_atrate",
+   "url_count_hash",
+   "url_count_semicolon",
+   "path_count_no_of_embed",
+   "path_count_pertwent",
+   "path_count_nonascii",
+   "pdomain_len",
+   "pdomain_count_hyphen",
+   "pdomain_count_atrate",
+   "pdomain_count_non_alphanum",
+   "pdomain_count_digit"
+  ],
+  "sources": [
+   {
+    "source": "dmoz_harvard",
+    "label": 0,
+    "rows": 1922620,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 0.0,
+    "leading_dot_share": 0.09798296075147456,
+    "trailing_slash_share": 0.0,
+    "with_path_share": 0.0,
+    "mean_length": 16.545113438953095
+   },
+   {
+    "source": "data_clean_train_mendel",
+    "label": 0,
+    "rows": 893212,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 1.1195550440432955e-06,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.5474277103308062,
+    "with_path_share": 0.8261431776554726,
+    "mean_length": 25.74691786496375
+   },
+   {
+    "source": "alexatop1m",
+    "label": 0,
+    "rows": 799616,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 0.0,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.0,
+    "with_path_share": 0.0,
+    "mean_length": 14.309963782615656
+   },
+   {
+    "source": "domcop",
+    "label": 0,
+    "rows": 638000,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 0.0,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.0,
+    "with_path_share": 0.0,
+    "mean_length": 16.859631661442005
+   },
+   {
+    "source": "phishtank",
+    "label": 1,
+    "rows": 536016,
+    "http_prefix_share": 1.6790543565863707e-05,
+    "www_prefix_share": 3.544670308349005e-05,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.5906278917047252,
+    "with_path_share": 0.9296774723142592,
+    "mean_length": 26.43175576848452
+   },
+   {
+    "source": "ALL-phishing-links",
+    "label": 1,
+    "rows": 492848,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 6.087069441288186e-06,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 1.014511573548031e-05,
+    "with_path_share": 0.9983544622277051,
+    "mean_length": 79.97786132844203
+   },
+   {
+    "source": "majestic_million",
+    "label": 0,
+    "rows": 446403,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 0.0,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.0,
+    "with_path_share": 0.0,
+    "mean_length": 15.146526793054706
+   },
+   {
+    "source": "ALL-phishing-domains",
+    "label": 1,
+    "rows": 378118,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 5.289354116968777e-06,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.0,
+    "with_path_share": 0.0,
+    "mean_length": 25.743659386752284
+   },
+   {
+    "source": "tranco_K2K4W",
+    "label": 0,
+    "rows": 300632,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 0.0,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.0,
+    "with_path_share": 0.0,
+    "mean_length": 13.61926874051997
+   },
+   {
+    "source": "data_clean_test_mendel",
+    "label": 0,
+    "rows": 278559,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 0.0,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.5510322768246584,
+    "with_path_share": 0.8295118807864761,
+    "mean_length": 25.712010740992035
+   },
+   {
+    "source": "data_clean_train_mendel",
+    "label": 1,
+    "rows": 21467,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 0.0,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.6921786928774398,
+    "with_path_share": 0.8929519727954535,
+    "mean_length": 26.931150137420225
+   },
+   {
+    "source": "aa419",
+    "label": 1,
+    "rows": 10033,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 9.96710854181202e-05,
+    "leading_dot_share": 9.96710854181202e-05,
+    "trailing_slash_share": 0.0014950662812718031,
+    "with_path_share": 0.0032891458187979668,
+    "mean_length": 18.657231137247084
+   },
+   {
+    "source": "data_clean_test_mendel",
+    "label": 1,
+    "rows": 6394,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 0.0,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.6992492962152017,
+    "with_path_share": 0.8992805755395683,
+    "mean_length": 26.779480763215513
+   },
+   {
+    "source": "manual",
+    "label": 0,
+    "rows": 4130,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 0.00048426150121065375,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.09322033898305085,
+    "with_path_share": 0.9934624697336562,
+    "mean_length": 127.2549636803874
+   },
+   {
+    "source": "openphish",
+    "label": 1,
+    "rows": 791,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 0.0,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.5562579013906448,
+    "with_path_share": 1.0,
+    "mean_length": 58.02022756005057
+   },
+   {
+    "source": "manual",
+    "label": 1,
+    "rows": 6,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 0.0,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.0,
+    "with_path_share": 0.0,
+    "mean_length": 11.0
+   },
+   {
+    "source": "top500Domains",
+    "label": 0,
+    "rows": 3,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 0.0,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.0,
+    "with_path_share": 0.0,
+    "mean_length": 19.333333333333332
+   }
+  ],
+  "unique_raw_urls": 6728848,
+  "duplicate_url_rows": 0,
+  "unique_canonical_urls": 6295926,
+  "duplicate_canonical_rows": 432922,
+  "urls_with_conflicting_labels": 0,
+  "url_length": {
+   "min": 2,
+   "quantiles": {
+    "p25": 13.0,
+    "p50": 18.0,
+    "p75": 25.0,
+    "p90": 37.0,
+    "p95": 54.0,
+    "p99": 128.0,
+    "p99.9": 383.0
+   },
+   "max": 8394,
+   "mean": 23.75615261334481
+  },
+  "length_histogram": [
+   {
+    "bin": 0,
+    "label": 0,
+    "rows": 246
+   },
+   {
+    "bin": 0,
+    "label": 1,
+    "rows": 16
+   },
+   {
+    "bin": 5,
+    "label": 0,
+    "rows": 441149
+   },
+   {
+    "bin": 5,
+    "label": 1,
+    "rows": 11125
+   },
+   {
+    "bin": 10,
+    "label": 0,
+    "rows": 1718636
+   },
+   {
+    "bin": 10,
+    "label": 1,
+    "rows": 103115
+   },
+   {
+    "bin": 15,
+    "label": 0,
+    "rows": 1582076
+   },
+   {
+    "bin": 15,
+    "label": 1,
+    "rows": 165763
+   },
+   {
+    "bin": 20,
+    "label": 0,
+    "rows": 796550
+   },
+   {
+    "bin": 20,
+    "label": 1,
+    "rows": 210110
+   },
+   {
+    "bin": 25,
+    "label": 0,
+    "rows": 321069
+   },
+   {
+    "bin": 25,
+    "label": 1,
+    "rows": 215331
+   },
+   {
+    "bin": 30,
+    "label": 0,
+    "rows": 146596
+   },
+   {
+    "bin": 30,
+    "label": 1,
+    "rows": 201959
+   },
+   {
+    "bin": 35,
+    "label": 0,
+    "rows": 90644
+   },
+   {
+    "bin": 35,
+    "label": 1,
+    "rows": 127608
+   },
+   {
+    "bin": 40,
+    "label": 0,
+    "rows": 61888
+   },
+   {
+    "bin": 40,
+    "label": 1,
+    "rows": 54425
+   },
+   {
+    "bin": 45,
+    "label": 0,
+    "rows": 41895
+   },
+   {
+    "bin": 45,
+    "label": 1,
+    "rows": 48228
+   },
+   {
+    "bin": 50,
+    "label": 0,
+    "rows": 28488
+   },
+   {
+    "bin": 50,
+    "label": 1,
+    "rows": 35280
+   },
+   {
+    "bin": 55,
+    "label": 0,
+    "rows": 17564
+   },
+   {
+    "bin": 55,
+    "label": 1,
+    "rows": 36233
+   },
+   {
+    "bin": 60,
+    "label": 0,
+    "rows": 11416
+   },
+   {
+    "bin": 60,
+    "label": 1,
+    "rows": 28356
+   },
+   {
+    "bin": 65,
+    "label": 0,
+    "rows": 7152
+   },
+   {
+    "bin": 65,
+    "label": 1,
+    "rows": 23378
+   },
+   {
+    "bin": 70,
+    "label": 0,
+    "rows": 3983
+   },
+   {
+    "bin": 70,
+    "label": 1,
+    "rows": 19546
+   },
+   {
+    "bin": 75,
+    "label": 0,
+    "rows": 2849
+   },
+   {
+    "bin": 75,
+    "label": 1,
+    "rows": 19985
+   },
+   {
+    "bin": 80,
+    "label": 0,
+    "rows": 2494
+   },
+   {
+    "bin": 80,
+    "label": 1,
+    "rows": 17572
+   },
+   {
+    "bin": 85,
+    "label": 0,
+    "rows": 3091
+   },
+   {
+    "bin": 85,
+    "label": 1,
+    "rows": 14550
+   },
+   {
+    "bin": 90,
+    "label": 0,
+    "rows": 966
+   },
+   {
+    "bin": 90,
+    "label": 1,
+    "rows": 11054
+   },
+   {
+    "bin": 95,
+    "label": 0,
+    "rows": 640
+   },
+   {
+    "bin": 95,
+    "label": 1,
+    "rows": 9119
+   },
+   {
+    "bin": 100,
+    "label": 0,
+    "rows": 485
+   },
+   {
+    "bin": 100,
+    "label": 1,
+    "rows": 7548
+   },
+   {
+    "bin": 105,
+    "label": 0,
+    "rows": 401
+   },
+   {
+    "bin": 105,
+    "label": 1,
+    "rows": 6000
+   },
+   {
+    "bin": 110,
+    "label": 0,
+    "rows": 293
+   },
+   {
+    "bin": 110,
+    "label": 1,
+    "rows": 4265
+   },
+   {
+    "bin": 115,
+    "label": 0,
+    "rows": 162
+   },
+   {
+    "bin": 115,
+    "label": 1,
+    "rows": 3782
+   },
+   {
+    "bin": 120,
+    "label": 0,
+    "rows": 121
+   },
+   {
+    "bin": 120,
+    "label": 1,
+    "rows": 3508
+   },
+   {
+    "bin": 125,
+    "label": 0,
+    "rows": 203
+   },
+   {
+    "bin": 125,
+    "label": 1,
+    "rows": 3477
+   },
+   {
+    "bin": 130,
+    "label": 0,
+    "rows": 108
+   },
+   {
+    "bin": 130,
+    "label": 1,
+    "rows": 3066
+   },
+   {
+    "bin": 135,
+    "label": 0,
+    "rows": 186
+   },
+   {
+    "bin": 135,
+    "label": 1,
+    "rows": 3017
+   },
+   {
+    "bin": 140,
+    "label": 0,
+    "rows": 113
+   },
+   {
+    "bin": 140,
+    "label": 1,
+    "rows": 2290
+   },
+   {
+    "bin": 145,
+    "label": 0,
+    "rows": 93
+   },
+   {
+    "bin": 145,
+    "label": 1,
+    "rows": 2602
+   },
+   {
+    "bin": 150,
+    "label": 0,
+    "rows": 115
+   },
+   {
+    "bin": 150,
+    "label": 1,
+    "rows": 2040
+   },
+   {
+    "bin": 155,
+    "label": 0,
+    "rows": 233
+   },
+   {
+    "bin": 155,
+    "label": 1,
+    "rows": 1615
+   },
+   {
+    "bin": 160,
+    "label": 0,
+    "rows": 93
+   },
+   {
+    "bin": 160,
+    "label": 1,
+    "rows": 1601
+   },
+   {
+    "bin": 165,
+    "label": 0,
+    "rows": 36
+   },
+   {
+    "bin": 165,
+    "label": 1,
+    "rows": 1737
+   },
+   {
+    "bin": 170,
+    "label": 0,
+    "rows": 72
+   },
+   {
+    "bin": 170,
+    "label": 1,
+    "rows": 1816
+   },
+   {
+    "bin": 175,
+    "label": 0,
+    "rows": 34
+   },
+   {
+    "bin": 175,
+    "label": 1,
+    "rows": 1910
+   },
+   {
+    "bin": 180,
+    "label": 0,
+    "rows": 32
+   },
+   {
+    "bin": 180,
+    "label": 1,
+    "rows": 2086
+   },
+   {
+    "bin": 185,
+    "label": 0,
+    "rows": 33
+   },
+   {
+    "bin": 185,
+    "label": 1,
+    "rows": 2913
+   },
+   {
+    "bin": 190,
+    "label": 0,
+    "rows": 38
+   },
+   {
+    "bin": 190,
+    "label": 1,
+    "rows": 3027
+   },
+   {
+    "bin": 195,
+    "label": 0,
+    "rows": 23
+   },
+   {
+    "bin": 195,
+    "label": 1,
+    "rows": 2323
+   },
+   {
+    "bin": 200,
+    "label": 0,
+    "rows": 93
+   },
+   {
+    "bin": 200,
+    "label": 1,
+    "rows": 2260
+   },
+   {
+    "bin": 205,
+    "label": 0,
+    "rows": 16
+   },
+   {
+    "bin": 205,
+    "label": 1,
+    "rows": 3125
+   },
+   {
+    "bin": 210,
+    "label": 0,
+    "rows": 21
+   },
+   {
+    "bin": 210,
+    "label": 1,
+    "rows": 1733
+   },
+   {
+    "bin": 215,
+    "label": 0,
+    "rows": 25
+   },
+   {
+    "bin": 215,
+    "label": 1,
+    "rows": 1659
+   },
+   {
+    "bin": 220,
+    "label": 0,
+    "rows": 8
+   },
+   {
+    "bin": 220,
+    "label": 1,
+    "rows": 1254
+   },
+   {
+    "bin": 225,
+    "label": 0,
+    "rows": 9
+   },
+   {
+    "bin": 225,
+    "label": 1,
+    "rows": 1102
+   },
+   {
+    "bin": 230,
+    "label": 0,
+    "rows": 9
+   },
+   {
+    "bin": 230,
+    "label": 1,
+    "rows": 1102
+   },
+   {
+    "bin": 235,
+    "label": 0,
+    "rows": 27
+   },
+   {
+    "bin": 235,
+    "label": 1,
+    "rows": 1346
+   },
+   {
+    "bin": 240,
+    "label": 0,
+    "rows": 14
+   },
+   {
+    "bin": 240,
+    "label": 1,
+    "rows": 1242
+   },
+   {
+    "bin": 245,
+    "label": 0,
+    "rows": 5
+   },
+   {
+    "bin": 245,
+    "label": 1,
+    "rows": 1040
+   },
+   {
+    "bin": 250,
+    "label": 0,
+    "rows": 680
+   },
+   {
+    "bin": 250,
+    "label": 1,
+    "rows": 16434
+   }
+  ],
+  "unique_registrable_domains": 4672226,
+  "top_domains": [
+   {
+    "domain": "geocities.com",
+    "rows": 42500,
+    "malicious": 525
+   },
+   {
+    "domain": "000webhostapp.com",
+    "rows": 34486,
+    "malicious": 34458
+   },
+   {
+    "domain": "tripod.com",
+    "rows": 30345,
+    "malicious": 600
+   },
+   {
+    "domain": "angelfire.com",
+    "rows": 16474,
+    "malicious": 165
+   },
+   {
+    "domain": "weebly.com",
+    "rows": 15434,
+    "malicious": 14423
+   },
+   {
+    "domain": "free.fr",
+    "rows": 13950,
+    "malicious": 223
+   },
+   {
+    "domain": "meb.k12.tr",
+    "rows": 12110,
+    "malicious": 0
+   },
+   {
+    "domain": "qwo231sdx.club",
+    "rows": 9955,
+    "malicious": 9955
+   },
+   {
+    "domain": "newadvent.org",
+    "rows": 9300,
+    "malicious": 0
+   },
+   {
+    "domain": "imdb.com",
+    "rows": 8043,
+    "malicious": 4
+   },
+   {
+    "domain": "yahoo.com",
+    "rows": 8028,
+    "malicious": 326
+   },
+   {
+    "domain": "wordpress.com",
+    "rows": 6442,
+    "malicious": 52
+   },
+   {
+    "domain": "tmweb.ru",
+    "rows": 6063,
+    "malicious": 6061
+   },
+   {
+    "domain": "weeblysite.com",
+    "rows": 5828,
+    "malicious": 5827
+   },
+   {
+    "domain": "tumblr.com",
+    "rows": 5654,
+    "malicious": 148
+   },
+   {
+    "domain": "swtest.ru",
+    "rows": 5601,
+    "malicious": 5599
+   },
+   {
+    "domain": "wikipedia.org",
+    "rows": 5563,
+    "malicious": 2
+   },
+   {
+    "domain": "bit.ly",
+    "rows": 5161,
+    "malicious": 5161
+   },
+   {
+    "domain": "doubleclick.net",
+    "rows": 4866,
+    "malicious": 2
+   },
+   {
+    "domain": "sourceforge.net",
+    "rows": 4840,
+    "malicious": 0
+   },
+   {
+    "domain": "co.vu",
+    "rows": 4603,
+    "malicious": 4581
+   },
+   {
+    "domain": "freewebs.com",
+    "rows": 4231,
+    "malicious": 4
+   },
+   {
+    "domain": "homestead.com",
+    "rows": 3912,
+    "malicious": 25
+   },
+   {
+    "domain": "godaddysites.com",
+    "rows": 3828,
+    "malicious": 3826
+   },
+   {
+    "domain": "tinyurl.com",
+    "rows": 3711,
+    "malicious": 3710
+   }
+  ]
+ },
+ "test": {
+  "rows": 1682213,
+  "columns": 60,
+  "column_types": {
+   "url": "VARCHAR",
+   "label": "DOUBLE",
+   "source": "VARCHAR",
+   "url_has_login": "DOUBLE",
+   "url_has_client": "DOUBLE",
+   "url_has_server": "DOUBLE",
+   "url_has_admin": "DOUBLE",
+   "url_has_ip": "DOUBLE",
+   "url_isshorted": "DOUBLE",
+   "url_len": "DOUBLE",
+   "url_entropy": "DOUBLE",
+   "url_hamming_1": "DOUBLE",
+   "url_hamming_00": "DOUBLE",
+   "url_hamming_10": "DOUBLE",
+   "url_hamming_01": "DOUBLE",
+   "url_hamming_11": "DOUBLE",
+   "url_2bentropy": "DOUBLE",
+   "url_3bentropy": "DOUBLE",
+   "url_count_dot": "DOUBLE",
+   "url_count_https": "DOUBLE",
+   "url_count_http": "DOUBLE",
+   "url_count_perc": "DOUBLE",
+   "url_count_hyphen": "DOUBLE",
+   "url_count_www": "DOUBLE",
+   "url_count_atrate": "DOUBLE",
+   "url_count_hash": "DOUBLE",
+   "url_count_semicolon": "DOUBLE",
+   "url_count_underscore": "DOUBLE",
+   "url_count_ques": "DOUBLE",
+   "url_count_equal": "DOUBLE",
+   "url_count_amp": "DOUBLE",
+   "url_count_letter": "DOUBLE",
+   "url_count_digit": "DOUBLE",
+   "url_count_sensitive_financial_words": "DOUBLE",
+   "url_count_sensitive_words": "DOUBLE",
+   "url_nunique_chars_ratio": "DOUBLE",
+   "path_len": "DOUBLE",
+   "path_count_no_of_dir": "DOUBLE",
+   "path_count_no_of_embed": "DOUBLE",
+   "path_count_zero": "DOUBLE",
+   "path_count_pertwent": "DOUBLE",
+   "path_has_any_sensitive_words": "DOUBLE",
+   "path_count_lower": "DOUBLE",
+   "path_count_upper": "DOUBLE",
+   "path_count_nonascii": "DOUBLE",
+   "path_has_singlechardir": "DOUBLE",
+   "path_has_upperdir": "DOUBLE",
+   "query_len": "DOUBLE",
+   "query_count_components": "DOUBLE",
+   "pdomain_len": "DOUBLE",
+   "pdomain_count_hyphen": "DOUBLE",
+   "pdomain_count_atrate": "DOUBLE",
+   "pdomain_count_non_alphanum": "DOUBLE",
+   "pdomain_count_digit": "DOUBLE",
+   "tld_len": "DOUBLE",
+   "tld": "VARCHAR",
+   "tld_is_sus": "DOUBLE",
+   "pdomain_min_distance": "DOUBLE",
+   "subdomain_len": "DOUBLE",
+   "subdomain_count_dot": "DOUBLE"
+  },
+  "csv": {
+   "encoding": "UTF-8",
+   "delimiter": ",",
+   "bytes": 489567929,
+   "fingerprint": "e1a64fb4e83f2235"
+  },
+  "labels": {
+   "0": 1320794,
+   "1": 361419
+  },
+  "missing": {
+   "url": 0,
+   "label": 0,
+   "source": 0,
+   "url_has_login": 0,
+   "url_has_client": 0,
+   "url_has_server": 0,
+   "url_has_admin": 0,
+   "url_has_ip": 0,
+   "url_isshorted": 0,
+   "url_len": 0,
+   "url_entropy": 0,
+   "url_hamming_1": 0,
+   "url_hamming_00": 0,
+   "url_hamming_10": 0,
+   "url_hamming_01": 0,
+   "url_hamming_11": 0,
+   "url_2bentropy": 0,
+   "url_3bentropy": 0,
+   "url_count_dot": 0,
+   "url_count_https": 0,
+   "url_count_http": 0,
+   "url_count_perc": 0,
+   "url_count_hyphen": 0,
+   "url_count_www": 0,
+   "url_count_atrate": 0,
+   "url_count_hash": 0,
+   "url_count_semicolon": 0,
+   "url_count_underscore": 0,
+   "url_count_ques": 0,
+   "url_count_equal": 0,
+   "url_count_amp": 0,
+   "url_count_letter": 0,
+   "url_count_digit": 0,
+   "url_count_sensitive_financial_words": 0,
+   "url_count_sensitive_words": 0,
+   "url_nunique_chars_ratio": 0,
+   "path_len": 0,
+   "path_count_no_of_dir": 0,
+   "path_count_no_of_embed": 0,
+   "path_count_zero": 0,
+   "path_count_pertwent": 0,
+   "path_has_any_sensitive_words": 0,
+   "path_count_lower": 0,
+   "path_count_upper": 0,
+   "path_count_nonascii": 0,
+   "path_has_singlechardir": 0,
+   "path_has_upperdir": 0,
+   "query_len": 0,
+   "query_count_components": 0,
+   "pdomain_len": 0,
+   "pdomain_count_hyphen": 0,
+   "pdomain_count_atrate": 0,
+   "pdomain_count_non_alphanum": 0,
+   "pdomain_count_digit": 0,
+   "tld_len": 0,
+   "tld": 0,
+   "tld_is_sus": 0,
+   "pdomain_min_distance": 0,
+   "subdomain_len": 0,
+   "subdomain_count_dot": 0
+  },
+  "non_finite": {
+   "url_has_login": 0,
+   "url_has_client": 0,
+   "url_has_server": 0,
+   "url_has_admin": 0,
+   "url_has_ip": 0,
+   "url_isshorted": 0,
+   "url_len": 0,
+   "url_entropy": 0,
+   "url_hamming_1": 0,
+   "url_hamming_00": 0,
+   "url_hamming_10": 0,
+   "url_hamming_01": 0,
+   "url_hamming_11": 0,
+   "url_2bentropy": 0,
+   "url_3bentropy": 0,
+   "url_count_dot": 0,
+   "url_count_https": 0,
+   "url_count_http": 0,
+   "url_count_perc": 0,
+   "url_count_hyphen": 0,
+   "url_count_www": 0,
+   "url_count_atrate": 0,
+   "url_count_hash": 0,
+   "url_count_semicolon": 0,
+   "url_count_underscore": 0,
+   "url_count_ques": 0,
+   "url_count_equal": 0,
+   "url_count_amp": 0,
+   "url_count_letter": 0,
+   "url_count_digit": 0,
+   "url_count_sensitive_financial_words": 0,
+   "url_count_sensitive_words": 0,
+   "url_nunique_chars_ratio": 0,
+   "path_len": 0,
+   "path_count_no_of_dir": 0,
+   "path_count_no_of_embed": 0,
+   "path_count_zero": 0,
+   "path_count_pertwent": 0,
+   "path_has_any_sensitive_words": 0,
+   "path_count_lower": 0,
+   "path_count_upper": 0,
+   "path_count_nonascii": 0,
+   "path_has_singlechardir": 0,
+   "path_has_upperdir": 0,
+   "query_len": 0,
+   "query_count_components": 0,
+   "pdomain_len": 0,
+   "pdomain_count_hyphen": 0,
+   "pdomain_count_atrate": 0,
+   "pdomain_count_non_alphanum": 0,
+   "pdomain_count_digit": 0,
+   "tld_len": 0,
+   "tld_is_sus": 0,
+   "pdomain_min_distance": 0,
+   "subdomain_len": 0,
+   "subdomain_count_dot": 0
+  },
+  "negative_values": {
+   "url_has_login": 0,
+   "url_has_client": 0,
+   "url_has_server": 0,
+   "url_has_admin": 0,
+   "url_has_ip": 0,
+   "url_isshorted": 0,
+   "url_len": 0,
+   "url_entropy": 0,
+   "url_hamming_1": 0,
+   "url_hamming_00": 0,
+   "url_hamming_10": 0,
+   "url_hamming_01": 0,
+   "url_hamming_11": 0,
+   "url_2bentropy": 0,
+   "url_3bentropy": 0,
+   "url_count_dot": 0,
+   "url_count_https": 0,
+   "url_count_http": 0,
+   "url_count_perc": 0,
+   "url_count_hyphen": 0,
+   "url_count_www": 0,
+   "url_count_atrate": 0,
+   "url_count_hash": 0,
+   "url_count_semicolon": 0,
+   "url_count_underscore": 0,
+   "url_count_ques": 0,
+   "url_count_equal": 0,
+   "url_count_amp": 0,
+   "url_count_letter": 0,
+   "url_count_digit": 0,
+   "url_count_sensitive_financial_words": 0,
+   "url_count_sensitive_words": 0,
+   "url_nunique_chars_ratio": 0,
+   "path_len": 0,
+   "path_count_no_of_dir": 0,
+   "path_count_no_of_embed": 0,
+   "path_count_zero": 0,
+   "path_count_pertwent": 0,
+   "path_has_any_sensitive_words": 0,
+   "path_count_lower": 0,
+   "path_count_upper": 0,
+   "path_count_nonascii": 0,
+   "path_has_singlechardir": 0,
+   "path_has_upperdir": 0,
+   "query_len": 0,
+   "query_count_components": 0,
+   "pdomain_len": 0,
+   "pdomain_count_hyphen": 0,
+   "pdomain_count_atrate": 0,
+   "pdomain_count_non_alphanum": 0,
+   "pdomain_count_digit": 0,
+   "tld_len": 0,
+   "tld_is_sus": 0,
+   "pdomain_min_distance": 0,
+   "subdomain_len": 0,
+   "subdomain_count_dot": 0
+  },
+  "numeric_stats": {
+   "url_has_login": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.015624061875636438,
+    "std": 0.12401592867911204,
+    "most_common_value_share": 0.9843759381243635
+   },
+   "url_has_client": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.0019712129201236704,
+    "std": 0.04435456278385778,
+    "most_common_value_share": 0.9980287870798763
+   },
+   "url_has_server": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.0022583347055337225,
+    "std": 0.04746824864992897,
+    "most_common_value_share": 0.9977416652944663
+   },
+   "url_has_admin": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.0036671931556824253,
+    "std": 0.0604462145220139,
+    "most_common_value_share": 0.9963328068443176
+   },
+   "url_has_ip": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.0036416315888653816,
+    "std": 0.06023595361772236,
+    "most_common_value_share": 0.9963583684111346
+   },
+   "url_isshorted": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.05057564054016941,
+    "std": 0.21912951677973752,
+    "most_common_value_share": 0.9494243594598306
+   },
+   "url_len": {
+    "min": 2.0,
+    "max": 8250.0,
+    "mean": 23.78756614055414,
+    "std": 34.23824973499694,
+    "most_common_value_share": 0.06077530015521221
+   },
+   "url_entropy": {
+    "min": -0.0,
+    "max": 5.354315429593166,
+    "mean": 3.5270062993174367,
+    "std": 0.46003793813432176,
+    "most_common_value_share": 0.014562959625207985
+   },
+   "url_hamming_1": {
+    "min": 0.3157894736842105,
+    "max": 0.71875,
+    "mean": 0.5344458277594147,
+    "std": 0.028110924229591286,
+    "most_common_value_share": 0.04194355887155788
+   },
+   "url_hamming_00": {
+    "min": 0.0,
+    "max": 0.3125,
+    "mean": 0.11033368902178027,
+    "std": 0.021831256356059214,
+    "most_common_value_share": 0.09241041413899428
+   },
+   "url_hamming_10": {
+    "min": 0.1151960784313725,
+    "max": 0.3035714285714285,
+    "mean": 0.20335282217139364,
+    "std": 0.014981789757015716,
+    "most_common_value_share": 0.05936763061514802
+   },
+   "url_hamming_01": {
+    "min": 0.140625,
+    "max": 0.375,
+    "mean": 0.27616043262396556,
+    "std": 0.014415488803689007,
+    "most_common_value_share": 0.04970060271796734
+   },
+   "url_hamming_11": {
+    "min": 0.0521472392638036,
+    "max": 0.34375,
+    "mean": 0.1928465174479632,
+    "std": 0.02055563356108438,
+    "most_common_value_share": 0.0663822001137787
+   },
+   "url_2bentropy": {
+    "min": 1.5016144718101818,
+    "max": 1.890328566659046,
+    "mean": 1.7827216271154782,
+    "std": 0.023519402882274113,
+    "most_common_value_share": 0.0008126200427650957
+   },
+   "url_3bentropy": {
+    "min": 1.6556390622295665,
+    "max": 2.585352148513975,
+    "mean": 2.345036134643416,
+    "std": 0.044336328425614115,
+    "most_common_value_share": 9.986844709914856e-05
+   },
+   "url_count_dot": {
+    "min": 0.0,
+    "max": 111.0,
+    "mean": 1.5120707068605461,
+    "std": 0.9572537292289115,
+    "most_common_value_share": 0.6386218629864351
+   },
+   "url_count_https": {
+    "min": 0.0,
+    "max": 6.0,
+    "mean": 0.0016620962981501153,
+    "std": 0.04560929624499404,
+    "most_common_value_share": 0.9984633337157661
+   },
+   "url_count_http": {
+    "min": 0.0,
+    "max": 8.0,
+    "mean": 0.0025615067770847094,
+    "std": 0.07191478676969199,
+    "most_common_value_share": 0.9980745601181301
+   },
+   "url_count_perc": {
+    "min": 0.0,
+    "max": 536.0,
+    "mean": 0.019127779894698233,
+    "std": 1.780170623166846,
+    "most_common_value_share": 0.9971965500207167
+   },
+   "url_count_hyphen": {
+    "min": 0.0,
+    "max": 123.0,
+    "mean": 0.2809305361449472,
+    "std": 0.766112857259507,
+    "most_common_value_share": 0.807318098243207
+   },
+   "url_count_www": {
+    "min": 0.0,
+    "max": 6.0,
+    "mean": 0.005216937450845999,
+    "std": 0.07420223107805186,
+    "most_common_value_share": 0.994915031568535
+   },
+   "url_count_atrate": {
+    "min": 0.0,
+    "max": 11.0,
+    "mean": 0.0024622327850278175,
+    "std": 0.061910645874574836,
+    "most_common_value_share": 0.9978825511394811
+   },
+   "url_count_hash": {
+    "min": 0.0,
+    "max": 37.0,
+    "mean": 0.0011110364739780278,
+    "std": 0.04626647939064352,
+    "most_common_value_share": 0.9989549480357125
+   },
+   "url_count_semicolon": {
+    "min": 0.0,
+    "max": 25.0,
+    "mean": 0.003887141521317455,
+    "std": 0.10965577094535874,
+    "most_common_value_share": 0.9978486672020725
+   },
+   "url_count_underscore": {
+    "min": 0.0,
+    "max": 136.0,
+    "mean": 0.04334231158598822,
+    "std": 0.6022241866328568,
+    "most_common_value_share": 0.9761308466882612
+   },
+   "url_count_ques": {
+    "min": 0.0,
+    "max": 22.0,
+    "mean": 0.02725754705260273,
+    "std": 0.17011745869747102,
+    "most_common_value_share": 0.973767293440248
+   },
+   "url_count_equal": {
+    "min": 0.0,
+    "max": 131.0,
+    "mean": 0.05277096301122391,
+    "std": 0.4575582862359192,
+    "most_common_value_share": 0.974516901248534
+   },
+   "url_count_amp": {
+    "min": 0.0,
+    "max": 130.0,
+    "mean": 0.02411941888452889,
+    "std": 0.32726351265811826,
+    "most_common_value_share": 0.988978209061516
+   },
+   "url_count_letter": {
+    "min": 0.0,
+    "max": 3244.0,
+    "mean": 19.610743110414674,
+    "std": 22.25727249946556,
+    "most_common_value_share": 0.06371785261438355
+   },
+   "url_count_digit": {
+    "min": 0.0,
+    "max": 1143.0,
+    "mean": 1.5700758465188416,
+    "std": 9.437987332746903,
+    "most_common_value_share": 0.823272082667296
+   },
+   "url_count_sensitive_financial_words": {
+    "min": 0.0,
+    "max": 6.0,
+    "mean": 0.013048288177537564,
+    "std": 0.12206705700938042,
+    "most_common_value_share": 0.9878558779417351
+   },
+   "url_count_sensitive_words": {
+    "min": 0.0,
+    "max": 134.0,
+    "mean": 0.08175540196158275,
+    "std": 0.5549638603714049,
+    "most_common_value_share": 0.9382307710141343
+   },
+   "url_nunique_chars_ratio": {
+    "min": 0.0032727272727272,
+    "max": 1.0,
+    "mean": 0.6886066202585183,
+    "std": 0.15527289601995972,
+    "most_common_value_share": 0.048116974485395134
+   },
+   "path_len": {
+    "min": 0.0,
+    "max": 8192.0,
+    "mean": 1.6313534611847609,
+    "std": 10.721259715376618,
+    "most_common_value_share": 0.8084142733411286
+   },
+   "path_count_no_of_dir": {
+    "min": 0.0,
+    "max": 136.0,
+    "mean": 0.5960784989772401,
+    "std": 1.5987937918545105,
+    "most_common_value_share": 0.7042883392293366
+   },
+   "path_count_no_of_embed": {
+    "min": 0.0,
+    "max": 3.0,
+    "mean": 0.000294849700959391,
+    "std": 0.01764674207315399,
+    "most_common_value_share": 0.9997122837595477
+   },
+   "path_count_zero": {
+    "min": 0.0,
+    "max": 536.0,
+    "mean": 0.15324575425347445,
+    "std": 1.8650970798856512,
+    "most_common_value_share": 0.9321584127574808
+   },
+   "path_count_pertwent": {
+    "min": 0.0,
+    "max": 536.0,
+    "mean": 0.01197054118592592,
+    "std": 1.7099911206805698,
+    "most_common_value_share": 0.9984871119174563
+   },
+   "path_has_any_sensitive_words": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.06039841565842138,
+    "std": 0.23822352328091612,
+    "most_common_value_share": 0.9396015843415786
+   },
+   "path_count_lower": {
+    "min": 0.0,
+    "max": 3134.0,
+    "mean": 18.330773808073054,
+    "std": 16.152646758466613,
+    "most_common_value_share": 0.06398119619810333
+   },
+   "path_count_upper": {
+    "min": 0.0,
+    "max": 358.0,
+    "mean": 0.15999281898308954,
+    "std": 2.091082340048225,
+    "most_common_value_share": 0.9704062446313279
+   },
+   "path_count_nonascii": {
+    "min": 0.0,
+    "max": 6.0,
+    "mean": 0.0013381183001201394,
+    "std": 0.0374871247822078,
+    "most_common_value_share": 0.9986838765364434
+   },
+   "path_has_singlechardir": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.007348653232379015,
+    "std": 0.08540872629918576,
+    "most_common_value_share": 0.992651346767621
+   },
+   "path_has_upperdir": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.007029430874687093,
+    "std": 0.08354650187928322,
+    "most_common_value_share": 0.9929705691253129
+   },
+   "query_len": {
+    "min": 0.0,
+    "max": 1699.0,
+    "mean": 1.7778824679157752,
+    "std": 18.595237446252654,
+    "most_common_value_share": 0.9738838066285304
+   },
+   "query_count_components": {
+    "min": 0.0,
+    "max": 131.0,
+    "mean": 0.04909306966478086,
+    "std": 0.4135014988020902,
+    "most_common_value_share": 0.9738838066285304
+   },
+   "pdomain_len": {
+    "min": 0.0,
+    "max": 34.0,
+    "mean": 0.00010997418281751479,
+    "std": 0.046009154645089353,
+    "most_common_value_share": 0.9999934609945351
+   },
+   "pdomain_count_hyphen": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 1.78336512677051e-06,
+    "std": 0.0013354257547236947,
+    "most_common_value_share": 0.9999982166348732
+   },
+   "pdomain_count_atrate": {
+    "min": 0.0,
+    "max": 0.0,
+    "mean": 0.0,
+    "std": 0.0,
+    "most_common_value_share": 1.0
+   },
+   "pdomain_count_non_alphanum": {
+    "min": 0.0,
+    "max": 3.0,
+    "mean": 1.78336512677051e-05,
+    "std": 0.00706639268017685,
+    "most_common_value_share": 0.9999934609945351
+   },
+   "pdomain_count_digit": {
+    "min": 0.0,
+    "max": 11.0,
+    "mean": 3.626175757766704e-05,
+    "std": 0.019244328421925937,
+    "most_common_value_share": 0.9999964332697464
+   },
+   "tld_len": {
+    "min": 2.0,
+    "max": 26.0,
+    "mean": 3.102459082173304,
+    "std": 1.1287653256663361,
+    "most_common_value_share": 0.6207697836124201
+   },
+   "tld_is_sus": {
+    "min": 0.0,
+    "max": 1.0,
+    "mean": 0.08054925268084363,
+    "std": 0.2721416369712697,
+    "most_common_value_share": 0.9194507473191563
+   },
+   "pdomain_min_distance": {
+    "min": 0.0,
+    "max": 59.0,
+    "mean": 6.651588116368141,
+    "std": 3.778031614890423,
+    "most_common_value_share": 0.12906332313446633
+   },
+   "subdomain_len": {
+    "min": 0.0,
+    "max": 221.0,
+    "mean": 2.265843861627511,
+    "std": 6.35044265874228,
+    "most_common_value_share": 0.8126729492638566
+   },
+   "subdomain_count_dot": {
+    "min": 0.0,
+    "max": 37.0,
+    "mean": 0.04732218809389774,
+    "std": 0.3171283985426733,
+    "most_common_value_share": 0.9669804002228017
+   }
+  },
+  "constant_columns": [
+   "pdomain_count_atrate"
+  ],
+  "near_constant_columns": [
+   "url_has_client",
+   "url_has_server",
+   "url_has_admin",
+   "url_has_ip",
+   "url_count_https",
+   "url_count_http",
+   "url_count_perc",
+   "url_count_atrate",
+   "url_count_hash",
+   "url_count_semicolon",
+   "path_count_no_of_embed",
+   "path_count_pertwent",
+   "path_count_nonascii",
+   "pdomain_len",
+   "pdomain_count_hyphen",
+   "pdomain_count_non_alphanum",
+   "pdomain_count_digit"
+  ],
+  "sources": [
+   {
+    "source": "dmoz_harvard",
+    "label": 0,
+    "rows": 479959,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 0.0,
+    "leading_dot_share": 0.0977520996585125,
+    "trailing_slash_share": 0.0,
+    "with_path_share": 0.0,
+    "mean_length": 16.547755120749898
+   },
+   {
+    "source": "data_clean_train_mendel",
+    "label": 0,
+    "rows": 223440,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 0.0,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.5441058002148228,
+    "with_path_share": 0.8258503401360544,
+    "mean_length": 25.77831632653061
+   },
+   {
+    "source": "alexatop1m",
+    "label": 0,
+    "rows": 199672,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 0.0,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.0,
+    "with_path_share": 0.0,
+    "mean_length": 14.320089947513923
+   },
+   {
+    "source": "domcop",
+    "label": 0,
+    "rows": 159833,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 0.0,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.0,
+    "with_path_share": 0.0,
+    "mean_length": 16.837430317894302
+   },
+   {
+    "source": "phishtank",
+    "label": 1,
+    "rows": 133914,
+    "http_prefix_share": 2.9869916513583344e-05,
+    "www_prefix_share": 5.2272353898770854e-05,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.5897590991233179,
+    "with_path_share": 0.9289992084472124,
+    "mean_length": 26.46653075854653
+   },
+   {
+    "source": "ALL-phishing-links",
+    "label": 1,
+    "rows": 123496,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 8.097428256785646e-06,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 8.097428256785646e-06,
+    "with_path_share": 0.9983967092051564,
+    "mean_length": 80.20846829047095
+   },
+   {
+    "source": "majestic_million",
+    "label": 0,
+    "rows": 112104,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 0.0,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.0,
+    "with_path_share": 0.0,
+    "mean_length": 15.149602155141654
+   },
+   {
+    "source": "ALL-phishing-domains",
+    "label": 1,
+    "rows": 94390,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 0.0,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.0,
+    "with_path_share": 0.0,
+    "mean_length": 25.722650704523783
+   },
+   {
+    "source": "tranco_K2K4W",
+    "label": 0,
+    "rows": 75278,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 0.0,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.0,
+    "with_path_share": 0.0,
+    "mean_length": 13.632867504450171
+   },
+   {
+    "source": "data_clean_test_mendel",
+    "label": 0,
+    "rows": 69460,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 0.0,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.5512525194356465,
+    "with_path_share": 0.8305067664843075,
+    "mean_length": 25.76219406852865
+   },
+   {
+    "source": "data_clean_train_mendel",
+    "label": 1,
+    "rows": 5394,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 0.0,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.6935483870967742,
+    "with_path_share": 0.9008157211716722,
+    "mean_length": 26.900630329996293
+   },
+   {
+    "source": "aa419",
+    "label": 1,
+    "rows": 2454,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 0.00040749796251018743,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.0012224938875305623,
+    "with_path_share": 0.0032599837000814994,
+    "mean_length": 18.71719641401793
+   },
+   {
+    "source": "data_clean_test_mendel",
+    "label": 1,
+    "rows": 1596,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 0.0,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.6948621553884712,
+    "with_path_share": 0.9078947368421053,
+    "mean_length": 27.146616541353385
+   },
+   {
+    "source": "manual",
+    "label": 0,
+    "rows": 1048,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 0.0,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.08587786259541985,
+    "with_path_share": 0.9952290076335878,
+    "mean_length": 121.02671755725191
+   },
+   {
+    "source": "openphish",
+    "label": 1,
+    "rows": 175,
+    "http_prefix_share": 0.0,
+    "www_prefix_share": 0.0,
+    "leading_dot_share": 0.0,
+    "trailing_slash_share": 0.4742857142857143,
+    "with_path_share": 1.0,
+    "mean_length": 58.6
+   }
+  ],
+  "unique_raw_urls": 1682213,
+  "duplicate_url_rows": 0,
+  "unique_canonical_urls": 1654555,
+  "duplicate_canonical_rows": 27658,
+  "urls_with_conflicting_labels": 0,
+  "url_length": {
+   "min": 2,
+   "quantiles": {
+    "p25": 13.0,
+    "p50": 18.0,
+    "p75": 25.0,
+    "p90": 37.0,
+    "p95": 54.0,
+    "p99": 129.0,
+    "p99.9": 382.0
+   },
+   "max": 8250,
+   "mean": 23.78756614055414
+  },
+  "length_histogram": [
+   {
+    "bin": 0,
+    "label": 0,
+    "rows": 70
+   },
+   {
+    "bin": 0,
+    "label": 1,
+    "rows": 3
+   },
+   {
+    "bin": 5,
+    "label": 0,
+    "rows": 110029
+   },
+   {
+    "bin": 5,
+    "label": 1,
+    "rows": 2839
+   },
+   {
+    "bin": 10,
+    "label": 0,
+    "rows": 429285
+   },
+   {
+    "bin": 10,
+    "label": 1,
+    "rows": 25456
+   },
+   {
+    "bin": 15,
+    "label": 0,
+    "rows": 395981
+   },
+   {
+    "bin": 15,
+    "label": 1,
+    "rows": 41609
+   },
+   {
+    "bin": 20,
+    "label": 0,
+    "rows": 198784
+   },
+   {
+    "bin": 20,
+    "label": 1,
+    "rows": 51929
+   },
+   {
+    "bin": 25,
+    "label": 0,
+    "rows": 80456
+   },
+   {
+    "bin": 25,
+    "label": 1,
+    "rows": 53921
+   },
+   {
+    "bin": 30,
+    "label": 0,
+    "rows": 36802
+   },
+   {
+    "bin": 30,
+    "label": 1,
+    "rows": 50874
+   },
+   {
+    "bin": 35,
+    "label": 0,
+    "rows": 22695
+   },
+   {
+    "bin": 35,
+    "label": 1,
+    "rows": 31975
+   },
+   {
+    "bin": 40,
+    "label": 0,
+    "rows": 15575
+   },
+   {
+    "bin": 40,
+    "label": 1,
+    "rows": 13554
+   },
+   {
+    "bin": 45,
+    "label": 0,
+    "rows": 10417
+   },
+   {
+    "bin": 45,
+    "label": 1,
+    "rows": 12121
+   },
+   {
+    "bin": 50,
+    "label": 0,
+    "rows": 7185
+   },
+   {
+    "bin": 50,
+    "label": 1,
+    "rows": 8864
+   },
+   {
+    "bin": 55,
+    "label": 0,
+    "rows": 4338
+   },
+   {
+    "bin": 55,
+    "label": 1,
+    "rows": 8874
+   },
+   {
+    "bin": 60,
+    "label": 0,
+    "rows": 2844
+   },
+   {
+    "bin": 60,
+    "label": 1,
+    "rows": 7116
+   },
+   {
+    "bin": 65,
+    "label": 0,
+    "rows": 1795
+   },
+   {
+    "bin": 65,
+    "label": 1,
+    "rows": 5921
+   },
+   {
+    "bin": 70,
+    "label": 0,
+    "rows": 965
+   },
+   {
+    "bin": 70,
+    "label": 1,
+    "rows": 4781
+   },
+   {
+    "bin": 75,
+    "label": 0,
+    "rows": 743
+   },
+   {
+    "bin": 75,
+    "label": 1,
+    "rows": 5107
+   },
+   {
+    "bin": 80,
+    "label": 0,
+    "rows": 640
+   },
+   {
+    "bin": 80,
+    "label": 1,
+    "rows": 4327
+   },
+   {
+    "bin": 85,
+    "label": 0,
+    "rows": 787
+   },
+   {
+    "bin": 85,
+    "label": 1,
+    "rows": 3749
+   },
+   {
+    "bin": 90,
+    "label": 0,
+    "rows": 259
+   },
+   {
+    "bin": 90,
+    "label": 1,
+    "rows": 2783
+   },
+   {
+    "bin": 95,
+    "label": 0,
+    "rows": 146
+   },
+   {
+    "bin": 95,
+    "label": 1,
+    "rows": 2288
+   },
+   {
+    "bin": 100,
+    "label": 0,
+    "rows": 123
+   },
+   {
+    "bin": 100,
+    "label": 1,
+    "rows": 1851
+   },
+   {
+    "bin": 105,
+    "label": 0,
+    "rows": 109
+   },
+   {
+    "bin": 105,
+    "label": 1,
+    "rows": 1507
+   },
+   {
+    "bin": 110,
+    "label": 0,
+    "rows": 72
+   },
+   {
+    "bin": 110,
+    "label": 1,
+    "rows": 1067
+   },
+   {
+    "bin": 115,
+    "label": 0,
+    "rows": 46
+   },
+   {
+    "bin": 115,
+    "label": 1,
+    "rows": 967
+   },
+   {
+    "bin": 120,
+    "label": 0,
+    "rows": 41
+   },
+   {
+    "bin": 120,
+    "label": 1,
+    "rows": 922
+   },
+   {
+    "bin": 125,
+    "label": 0,
+    "rows": 53
+   },
+   {
+    "bin": 125,
+    "label": 1,
+    "rows": 883
+   },
+   {
+    "bin": 130,
+    "label": 0,
+    "rows": 27
+   },
+   {
+    "bin": 130,
+    "label": 1,
+    "rows": 756
+   },
+   {
+    "bin": 135,
+    "label": 0,
+    "rows": 49
+   },
+   {
+    "bin": 135,
+    "label": 1,
+    "rows": 781
+   },
+   {
+    "bin": 140,
+    "label": 0,
+    "rows": 39
+   },
+   {
+    "bin": 140,
+    "label": 1,
+    "rows": 546
+   },
+   {
+    "bin": 145,
+    "label": 0,
+    "rows": 27
+   },
+   {
+    "bin": 145,
+    "label": 1,
+    "rows": 609
+   },
+   {
+    "bin": 150,
+    "label": 0,
+    "rows": 29
+   },
+   {
+    "bin": 150,
+    "label": 1,
+    "rows": 513
+   },
+   {
+    "bin": 155,
+    "label": 0,
+    "rows": 63
+   },
+   {
+    "bin": 155,
+    "label": 1,
+    "rows": 432
+   },
+   {
+    "bin": 160,
+    "label": 0,
+    "rows": 31
+   },
+   {
+    "bin": 160,
+    "label": 1,
+    "rows": 395
+   },
+   {
+    "bin": 165,
+    "label": 0,
+    "rows": 10
+   },
+   {
+    "bin": 165,
+    "label": 1,
+    "rows": 443
+   },
+   {
+    "bin": 170,
+    "label": 0,
+    "rows": 15
+   },
+   {
+    "bin": 170,
+    "label": 1,
+    "rows": 467
+   },
+   {
+    "bin": 175,
+    "label": 0,
+    "rows": 14
+   },
+   {
+    "bin": 175,
+    "label": 1,
+    "rows": 466
+   },
+   {
+    "bin": 180,
+    "label": 0,
+    "rows": 9
+   },
+   {
+    "bin": 180,
+    "label": 1,
+    "rows": 538
+   },
+   {
+    "bin": 185,
+    "label": 0,
+    "rows": 5
+   },
+   {
+    "bin": 185,
+    "label": 1,
+    "rows": 746
+   },
+   {
+    "bin": 190,
+    "label": 0,
+    "rows": 6
+   },
+   {
+    "bin": 190,
+    "label": 1,
+    "rows": 747
+   },
+   {
+    "bin": 195,
+    "label": 0,
+    "rows": 6
+   },
+   {
+    "bin": 195,
+    "label": 1,
+    "rows": 596
+   },
+   {
+    "bin": 200,
+    "label": 0,
+    "rows": 24
+   },
+   {
+    "bin": 200,
+    "label": 1,
+    "rows": 569
+   },
+   {
+    "bin": 205,
+    "label": 0,
+    "rows": 6
+   },
+   {
+    "bin": 205,
+    "label": 1,
+    "rows": 779
+   },
+   {
+    "bin": 210,
+    "label": 0,
+    "rows": 5
+   },
+   {
+    "bin": 210,
+    "label": 1,
+    "rows": 425
+   },
+   {
+    "bin": 215,
+    "label": 0,
+    "rows": 8
+   },
+   {
+    "bin": 215,
+    "label": 1,
+    "rows": 406
+   },
+   {
+    "bin": 220,
+    "label": 0,
+    "rows": 6
+   },
+   {
+    "bin": 220,
+    "label": 1,
+    "rows": 308
+   },
+   {
+    "bin": 225,
+    "label": 0,
+    "rows": 6
+   },
+   {
+    "bin": 225,
+    "label": 1,
+    "rows": 259
+   },
+   {
+    "bin": 230,
+    "label": 0,
+    "rows": 2
+   },
+   {
+    "bin": 230,
+    "label": 1,
+    "rows": 278
+   },
+   {
+    "bin": 235,
+    "label": 0,
+    "rows": 5
+   },
+   {
+    "bin": 235,
+    "label": 1,
+    "rows": 336
+   },
+   {
+    "bin": 240,
+    "label": 0,
+    "rows": 4
+   },
+   {
+    "bin": 240,
+    "label": 1,
+    "rows": 295
+   },
+   {
+    "bin": 245,
+    "label": 0,
+    "rows": 1
+   },
+   {
+    "bin": 245,
+    "label": 1,
+    "rows": 283
+   },
+   {
+    "bin": 250,
+    "label": 0,
+    "rows": 157
+   },
+   {
+    "bin": 250,
+    "label": 1,
+    "rows": 4158
+   }
+  ],
+  "unique_registrable_domains": 1340008,
+  "top_domains": [
+   {
+    "domain": "geocities.com",
+    "rows": 10444,
+    "malicious": 133
+   },
+   {
+    "domain": "000webhostapp.com",
+    "rows": 8586,
+    "malicious": 8583
+   },
+   {
+    "domain": "tripod.com",
+    "rows": 7543,
+    "malicious": 137
+   },
+   {
+    "domain": "angelfire.com",
+    "rows": 4151,
+    "malicious": 39
+   },
+   {
+    "domain": "weebly.com",
+    "rows": 3784,
+    "malicious": 3522
+   },
+   {
+    "domain": "free.fr",
+    "rows": 3568,
+    "malicious": 63
+   },
+   {
+    "domain": "meb.k12.tr",
+    "rows": 3065,
+    "malicious": 0
+   },
+   {
+    "domain": "qwo231sdx.club",
+    "rows": 2446,
+    "malicious": 2446
+   },
+   {
+    "domain": "newadvent.org",
+    "rows": 2370,
+    "malicious": 0
+   },
+   {
+    "domain": "yahoo.com",
+    "rows": 2034,
+    "malicious": 83
+   },
+   {
+    "domain": "imdb.com",
+    "rows": 1935,
+    "malicious": 0
+   },
+   {
+    "domain": "wordpress.com",
+    "rows": 1562,
+    "malicious": 15
+   },
+   {
+    "domain": "tmweb.ru",
+    "rows": 1505,
+    "malicious": 1504
+   },
+   {
+    "domain": "weeblysite.com",
+    "rows": 1468,
+    "malicious": 1468
+   },
+   {
+    "domain": "bit.ly",
+    "rows": 1414,
+    "malicious": 1413
+   },
+   {
+    "domain": "tumblr.com",
+    "rows": 1404,
+    "malicious": 38
+   },
+   {
+    "domain": "swtest.ru",
+    "rows": 1396,
+    "malicious": 1396
+   },
+   {
+    "domain": "wikipedia.org",
+    "rows": 1382,
+    "malicious": 1
+   },
+   {
+    "domain": "sourceforge.net",
+    "rows": 1279,
+    "malicious": 0
+   },
+   {
+    "domain": "doubleclick.net",
+    "rows": 1181,
+    "malicious": 0
+   },
+   {
+    "domain": "co.vu",
+    "rows": 1100,
+    "malicious": 1098
+   },
+   {
+    "domain": "freewebs.com",
+    "rows": 1090,
+    "malicious": 1
+   },
+   {
+    "domain": "homestead.com",
+    "rows": 936,
+    "malicious": 4
+   },
+   {
+    "domain": "tinyurl.com",
+    "rows": 936,
+    "malicious": 933
+   },
+   {
+    "domain": "godaddysites.com",
+    "rows": 899,
+    "malicious": 898
+   }
+  ]
+ },
+ "overlap": {
+  "official": {
+   "rows": 1682213,
+   "malicious": 361419,
+   "unique_urls": 1654555
+  },
+  "url_overlap_controlled": {
+   "rows": 1469084,
+   "malicious": 342478
+  },
+  "domain_overlap_controlled": {
+   "rows": 991101,
+   "malicious": 95539
+  },
+  "rows_with_url_in_train": 213129,
+  "rows_with_domain_in_train": 691112
+ },
+ "preparation": {
+  "train_cleaning": {
+   "rows_in": 6728848,
+   "rows_out": 6728846,
+   "dropped": {
+    "empty_hostname": 2
+   }
+  },
+  "test_cleaning": {
+   "rows_in": 1682213,
+   "rows_out": 1682213,
+   "dropped": {}
+  },
+  "training_pool": {
+   "clean_rows": 6728846,
+   "unique_urls": 6295926,
+   "duplicate_rows_removed": 432920,
+   "conflicting_urls_removed": 1074,
+   "rows_with_conflicting_urls": 2169,
+   "eligible_rows": 6294852,
+   "domains_in_multiple_partitions": 0,
+   "partitions": [
+    {
+     "partition": "calibration",
+     "label": 0,
+     "rows": 477622,
+     "domains": 404944
+    },
+    {
+     "partition": "calibration",
+     "label": 1,
+     "rows": 188220,
+     "domains": 62896
+    },
+    {
+     "partition": "train",
+     "label": 0,
+     "rows": 3933347,
+     "domains": 3244334
+    },
+    {
+     "partition": "train",
+     "label": 1,
+     "rows": 1083906,
+     "domains": 499271
+    },
+    {
+     "partition": "validation",
+     "label": 0,
+     "rows": 476583,
+     "domains": 405154
+    },
+    {
+     "partition": "validation",
+     "label": 1,
+     "rows": 135174,
+     "domains": 62952
+    }
+   ]
+  },
+  "test_overlap": {
+   "official": {
+    "rows": 1682213,
+    "malicious": 361419,
+    "unique_urls": 1654555
+   },
+   "url_overlap_controlled": {
+    "rows": 1469084,
+    "malicious": 342478
+   },
+   "domain_overlap_controlled": {
+    "rows": 991101,
+    "malicious": 95539
+   },
+   "rows_with_url_in_train": 213129,
+   "rows_with_domain_in_train": 691112
+  }
+ },
+ "label_mapping": {
+  "0": "benign",
+  "1": "malicious"
+ },
+ "feature_reproducibility": [
+  {
+   "column": "url_len",
+   "agreement": 1.0,
+   "checked_rows": 20000
+  },
+  {
+   "column": "url_entropy",
+   "agreement": 0.9707,
+   "checked_rows": 20000
+  },
+  {
+   "column": "url_count_dot",
+   "agreement": 1.0,
+   "checked_rows": 20000
+  },
+  {
+   "column": "url_count_hyphen",
+   "agreement": 1.0,
+   "checked_rows": 20000
+  },
+  {
+   "column": "url_count_underscore",
+   "agreement": 1.0,
+   "checked_rows": 20000
+  },
+  {
+   "column": "url_count_ques",
+   "agreement": 1.0,
+   "checked_rows": 20000
+  },
+  {
+   "column": "url_count_equal",
+   "agreement": 1.0,
+   "checked_rows": 20000
+  },
+  {
+   "column": "url_count_amp",
+   "agreement": 1.0,
+   "checked_rows": 20000
+  },
+  {
+   "column": "url_count_perc",
+   "agreement": 1.0,
+   "checked_rows": 20000
+  },
+  {
+   "column": "url_count_atrate",
+   "agreement": 1.0,
+   "checked_rows": 20000
+  },
+  {
+   "column": "url_count_digit",
+   "agreement": 1.0,
+   "checked_rows": 20000
+  },
+  {
+   "column": "url_count_letter",
+   "agreement": 1.0,
+   "checked_rows": 20000
+  },
+  {
+   "column": "url_nunique_chars_ratio",
+   "agreement": 1.0,
+   "checked_rows": 20000
+  }
+ ],
+ "highly_correlated_pairs": [
+  [
+   "url_len",
+   "url_count_letter",
+   0.9663636082109235
+  ]
+ ],
+ "label_correlation": [
+  [
+   "url_entropy",
+   0.4909420120604865
+  ],
+  [
+   "subdomain_len",
+   0.3984646053712289
+  ],
+  [
+   "url_nunique_chars_ratio",
+   -0.373838598821032
+  ],
+  [
+   "url_count_dot",
+   0.35029299379329887
+  ],
+  [
+   "path_count_no_of_dir",
+   0.33438899486372753
+  ],
+  [
+   "path_count_lower",
+   0.3282863243390102
+  ],
+  [
+   "path_len",
+   0.31242438149226265
+  ],
+  [
+   "url_len",
+   0.2940457615939056
+  ],
+  [
+   "path_has_any_sensitive_words",
+   0.2938235343640635
+  ],
+  [
+   "url_hamming_00",
+   0.2905747465420317
+  ],
+  [
+   "url_count_hyphen",
+   0.26650449467336046
+  ],
+  [
+   "url_count_digit",
+   0.2582773917369912
+  ],
+  [
+   "url_count_letter",
+   0.2505302644824559
+  ],
+  [
+   "url_has_login",
+   0.2379290040120221
+  ],
+  [
+   "url_2bentropy",
+   0.23311048502781673
+  ],
+  [
+   "url_hamming_1",
+   -0.2181911673733883
+  ],
+  [
+   "url_count_sensitive_words",
+   0.21125582846496135
+  ],
+  [
+   "url_count_ques",
+   0.2100951011010726
+  ],
+  [
+   "subdomain_count_dot",
+   0.20215992552644577
+  ],
+  [
+   "url_hamming_01",
+   -0.18920928927189223
+  ],
+  [
+   "query_count_components",
+   0.16667182720272716
+  ],
+  [
+   "url_count_sensitive_financial_words",
+   0.15994429157126902
+  ],
+  [
+   "path_has_upperdir",
+   0.1557695397604162
+  ],
+  [
+   "url_count_equal",
+   0.1525622258504641
+  ],
+  [
+   "url_3bentropy",
+   0.1344778273138407
+  ],
+  [
+   "url_hamming_10",
+   -0.13366250795479565
+  ],
+  [
+   "path_count_upper",
+   0.13290433338227928
+  ],
+  [
+   "path_count_zero",
+   0.12379388860656737
+  ],
+  [
+   "url_hamming_11",
+   -0.12227234376077735
+  ],
+  [
+   "tld_is_sus",
+   0.11902726751214032
+  ],
+  [
+   "url_has_ip",
+   0.11361698427146628
+  ],
+  [
+   "url_count_amp",
+   0.1124177066629078
+  ],
+  [
+   "query_len",
+   0.11148122392645617
+  ],
+  [
+   "path_has_singlechardir",
+   0.1075162260907585
+  ],
+  [
+   "url_has_admin",
+   0.10204786398311705
+  ],
+  [
+   "url_has_client",
+   0.07781557810919097
+  ],
+  [
+   "path_count_nonascii",
+   0.07181088549688967
+  ],
+  [
+   "url_count_atrate",
+   0.070288479683202
+  ],
+  [
+   "url_count_www",
+   0.06688826091630459
+  ],
+  [
+   "url_count_underscore",
+   0.06636356073012657
+  ],
+  [
+   "url_count_https",
+   0.06494123272888702
+  ],
+  [
+   "url_count_http",
+   0.061483634900313826
+  ],
+  [
+   "url_isshorted",
+   0.0441633301975142
+  ],
+  [
+   "url_count_hash",
+   0.04214778483005874
+  ],
+  [
+   "url_has_server",
+   0.030233557459842478
+  ],
+  [
+   "url_count_semicolon",
+   -0.019992512584971374
+  ],
+  [
+   "path_count_no_of_embed",
+   0.019823812668165255
+  ],
+  [
+   "url_count_perc",
+   0.017222192474114564
+  ],
+  [
+   "pdomain_min_distance",
+   0.01644573470112166
+  ],
+  [
+   "path_count_pertwent",
+   0.0112523118744271
+  ],
+  [
+   "tld_len",
+   0.0066627185225292835
+  ]
+ ],
+ "source_purity": {
+  "dmoz_harvard": 1.0,
+  "data_clean_train_mendel": 0.9765305642744613,
+  "alexatop1m": 1.0,
+  "domcop": 1.0,
+  "phishtank": 1.0,
+  "ALL-phishing-links": 1.0,
+  "majestic_million": 1.0,
+  "ALL-phishing-domains": 1.0,
+  "tranco_K2K4W": 1.0,
+  "data_clean_test_mendel": 0.9775612118489716,
+  "aa419": 1.0,
+  "manual": 0.9985493230174082,
+  "openphish": 1.0,
+  "top500Domains": 1.0
+ },
+ "rows_in_single_label_sources": 0.8211034043271597
+}

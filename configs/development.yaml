@@ -1,0 +1,5 @@
+name: development
+purpose: primary experiment used for the reported comparison
+samples: {train: 200000, validation: 40000, calibration: 40000}
+deep: {epochs: 12, batch_size: 256, patience: 3}
+search: {enabled: true}

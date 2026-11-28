@@ -1,0 +1,136 @@
+{
+  "model_id": "svm",
+  "display_name": "Linear SVM",
+  "input_kind": "numeric",
+  "version": "development-4309c7fb",
+  "run_signature": "4309c7fb2eea2c37",
+  "profile": "development",
+  "trained_at": "2026-11-28T11:55:16+00:00",
+  "seed": 42,
+  "training_seconds": 38.99,
+  "split_id": "62a76ebb8530",
+  "dataset_fingerprint": "c8f006add055e086",
+  "feature_schema": "safeurl-lexical-1-5e2ca4b56c",
+  "n_features": 95,
+  "sample_counts": {
+    "train": 200000,
+    "validation": 40000,
+    "calibration": 40000
+  },
+  "class_weights": {
+    "0": 0.6377835745218218,
+    "1": 2.314439789848867
+  },
+  "artifact": "svm.joblib",
+  "artifact_sha256": "ab4ced3d7974e8345b9dbeaff1aaf32e9bc128c1ab245953311d32679f999502",
+  "artifact_bytes": 4253,
+  "metrics_at_default_threshold": {
+    "train": {
+      "samples": 200000,
+      "malicious_samples": 43207,
+      "benign_samples": 156793,
+      "accuracy": 0.88777,
+      "precision": 0.7075643358461139,
+      "recall": 0.8189876640359202,
+      "f1": 0.7592095947134674,
+      "benign_precision": 0.9478561761195821,
+      "benign_recall": 0.9067241522261835,
+      "benign_f1": 0.9268340385029109,
+      "macro_precision": 0.827710255982848,
+      "macro_recall": 0.8628559081310518,
+      "macro_f1": 0.8430218166081891,
+      "weighted_f1": 0.8906212917888585,
+      "balanced_accuracy": 0.8628559081310518,
+      "true_positives": 35386,
+      "true_negatives": 142168,
+      "false_positives": 14625,
+      "false_negatives": 7821,
+      "false_positive_rate": 0.09327584777381644,
+      "false_negative_rate": 0.1810123359640799,
+      "specificity": 0.9067241522261835,
+      "threshold": 0.0,
+      "roc_auc": 0.9247023373298979,
+      "average_precision": 0.8550370301027832,
+      "pr_auc": 0.8550407191509539
+    },
+    "validation": {
+      "samples": 40000,
+      "malicious_samples": 8838,
+      "benign_samples": 31162,
+      "accuracy": 0.89785,
+      "precision": 0.7495798319327731,
+      "recall": 0.8074224937768726,
+      "f1": 0.7774267349384465,
+      "benign_precision": 0.9441601049868766,
+      "benign_recall": 0.9234965663307875,
+      "benign_f1": 0.933714026151001,
+      "macro_precision": 0.8468699684598249,
+      "macro_recall": 0.86545953005383,
+      "macro_f1": 0.8555703805447237,
+      "weighted_f1": 0.899182349157587,
+      "balanced_accuracy": 0.86545953005383,
+      "true_positives": 7136,
+      "true_negatives": 28778,
+      "false_positives": 2384,
+      "false_negatives": 1702,
+      "false_positive_rate": 0.0765034336692125,
+      "false_negative_rate": 0.19257750622312741,
+      "specificity": 0.9234965663307875,
+      "threshold": 0.0,
+      "roc_auc": 0.9270070937501574,
+      "average_precision": 0.8567106329212439,
+      "pr_auc": 0.8567039096924601
+    }
+  },
+  "environment": {
+    "python": "3.11.14",
+    "machine": "arm64",
+    "system": "Darwin"
+  },
+  "implementation": "sklearn.svm.LinearSVC",
+  "hyperparameters": {
+    "C": 0.01,
+    "loss": "squared_hinge",
+    "dual": false,
+    "class_weight": "balanced",
+    "max_iter": 5000
+  },
+  "search": [
+    {
+      "params": {
+        "C": 1.0
+      },
+      "validation_average_precision": 0.856148245659226,
+      "seconds": 7.4,
+      "fit_samples": 200000
+    },
+    {
+      "params": {
+        "C": 0.01
+      },
+      "validation_average_precision": 0.8567106329212439,
+      "seconds": 6.9,
+      "fit_samples": 200000
+    },
+    {
+      "params": {
+        "C": 0.1
+      },
+      "validation_average_precision": 0.8562266745996272,
+      "seconds": 7.3,
+      "fit_samples": 200000
+    },
+    {
+      "params": {
+        "C": 10.0
+      },
+      "validation_average_precision": 0.8561408479346861,
+      "seconds": 9.3,
+      "fit_samples": 200000
+    }
+  ],
+  "convergence": {
+    "iterations": 10,
+    "converged": true
+  }
+}

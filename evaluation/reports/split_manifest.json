@@ -1,0 +1,40 @@
+{
+  "profile": "development",
+  "seed": 42,
+  "train_fingerprint": "c8f006add055e086",
+  "requested": {
+    "train": 200000,
+    "validation": 40000,
+    "calibration": 40000
+  },
+  "fractions": {
+    "train": 0.8,
+    "validation": 0.1,
+    "calibration": 0.1
+  },
+  "grouping": "registrable domain (offline public suffix list, private suffixes included)",
+  "partitions": {
+    "train": {
+      "rows": 200000,
+      "benign": 156793,
+      "malicious": 43207,
+      "available_in_partition": 5017253,
+      "row_id_sha256": "cc08d9ee8a07a0e3"
+    },
+    "validation": {
+      "rows": 40000,
+      "benign": 31162,
+      "malicious": 8838,
+      "available_in_partition": 611757,
+      "row_id_sha256": "5b883fdc1e67f2a0"
+    },
+    "calibration": {
+      "rows": 40000,
+      "benign": 28693,
+      "malicious": 11307,
+      "available_in_partition": 665842,
+      "row_id_sha256": "9b0bc043a242d891"
+    }
+  },
+  "split_id": "62a76ebb8530"
+}

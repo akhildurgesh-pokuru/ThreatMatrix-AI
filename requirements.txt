@@ -1,0 +1,2 @@
+# Everything needed to reproduce the project locally
+-r requirements-dev.txt

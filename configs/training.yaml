@@ -1,0 +1,16 @@
+# Settings shared by every profile.
+seed: 42
+split_fractions: {train: 0.80, validation: 0.10, calibration: 0.10}
+workers: 6
+numeric:
+  top_tlds: 30
+sequence:
+  max_len: 128        # chosen from the training URL length distribution (see DATASET_AUDIT.md)
+  min_count: 5
+threshold:
+  max_false_positive_rate: 0.02   # constraint used when choosing the decision threshold on validation data
+risk_bands:
+  suspicious_from: 0.30
+  malicious_from: 0.70
+production:
+  selection_metric: macro_f1      # evaluated on the validation partition only

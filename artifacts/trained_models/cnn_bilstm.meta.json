@@ -1,0 +1,310 @@
+{
+  "model_id": "cnn_bilstm",
+  "display_name": "Hybrid CNN + BiLSTM",
+  "input_kind": "char",
+  "version": "development-57ff3c41",
+  "run_signature": "57ff3c41445b3ea5",
+  "profile": "development",
+  "trained_at": "2026-11-28T13:22:53+00:00",
+  "seed": 42,
+  "training_seconds": 1761.22,
+  "split_id": "62a76ebb8530",
+  "dataset_fingerprint": "c8f006add055e086",
+  "feature_schema": "safeurl-lexical-1-5e2ca4b56c",
+  "n_features": 95,
+  "sample_counts": {
+    "train": 200000,
+    "validation": 40000,
+    "calibration": 40000
+  },
+  "class_weights": {
+    "0": 0.6377835745218218,
+    "1": 2.314439789848867
+  },
+  "artifact": "cnn_bilstm.keras",
+  "artifact_sha256": "6b02f86623ba3f1537401be9bb6c7ac1007d579ed8a6d53bde7112d3861c7f5e",
+  "artifact_bytes": 1908218,
+  "metrics_at_default_threshold": {
+    "train": {
+      "samples": 200000,
+      "malicious_samples": 43207,
+      "benign_samples": 156793,
+      "accuracy": 0.958135,
+      "precision": 0.9014983863531582,
+      "recall": 0.9051079686161965,
+      "f1": 0.9032995715292134,
+      "benign_precision": 0.9738219895287958,
+      "benign_recall": 0.9727475078606825,
+      "benign_f1": 0.9732844521446143,
+      "macro_precision": 0.9376601879409769,
+      "macro_recall": 0.9389277382384396,
+      "macro_f1": 0.9382920118369138,
+      "weighted_f1": 0.958165268460866,
+      "balanced_accuracy": 0.9389277382384396,
+      "true_positives": 39107,
+      "true_negatives": 152520,
+      "false_positives": 4273,
+      "false_negatives": 4100,
+      "false_positive_rate": 0.027252492139317443,
+      "false_negative_rate": 0.09489203138380355,
+      "specificity": 0.9727475078606825,
+      "threshold": 0.5,
+      "roc_auc": 0.9790704983073213,
+      "average_precision": 0.9605093628300405,
+      "pr_auc": 0.9605090970386239,
+      "brier_score": 0.03776038185350989,
+      "expected_calibration_error": 0.0629301240979441
+    },
+    "validation": {
+      "samples": 40000,
+      "malicious_samples": 8838,
+      "benign_samples": 31162,
+      "accuracy": 0.936525,
+      "precision": 0.8508410382087557,
+      "recall": 0.8642226748133062,
+      "f1": 0.8574796519786697,
+      "benign_precision": 0.9613190213712407,
+      "benign_recall": 0.9570309992940119,
+      "benign_f1": 0.959170217898207,
+      "macro_precision": 0.9060800297899982,
+      "macro_recall": 0.910626837053659,
+      "macro_f1": 0.9083249349384384,
+      "weighted_f1": 0.9367016873582852,
+      "balanced_accuracy": 0.910626837053659,
+      "true_positives": 7638,
+      "true_negatives": 29823,
+      "false_positives": 1339,
+      "false_negatives": 1200,
+      "false_positive_rate": 0.04296900070598806,
+      "false_negative_rate": 0.13577732518669383,
+      "specificity": 0.9570309992940119,
+      "threshold": 0.5,
+      "roc_auc": 0.9563800110988079,
+      "average_precision": 0.9281429509791264,
+      "pr_auc": 0.928140550704424,
+      "brier_score": 0.05445957908600809,
+      "expected_calibration_error": 0.06514632719227824
+    }
+  },
+  "environment": {
+    "python": "3.11.14",
+    "machine": "arm64",
+    "system": "Darwin"
+  },
+  "implementation": "Keras",
+  "hyperparameters": {
+    "embedding_dim": 64,
+    "filters": 128,
+    "kernel_size": 5,
+    "lstm_units": 64,
+    "dense_units": 64,
+    "dropout": 0.3,
+    "learning_rate": 0.002,
+    "max_epochs": 30,
+    "optimizer": "adam",
+    "loss": "binary_crossentropy",
+    "max_len": 128,
+    "vocab_size": 91
+  },
+  "experiments": [
+    {
+      "variant": {},
+      "validation_pr_auc": 0.8849861025810242,
+      "parameters": 154049,
+      "fit_samples": 40000,
+      "epochs": 3
+    },
+    {
+      "variant": {
+        "filters": 64
+      },
+      "validation_pr_auc": 0.881974995136261,
+      "parameters": 100737,
+      "fit_samples": 40000,
+      "epochs": 3
+    },
+    {
+      "variant": {
+        "kernel_size": 3
+      },
+      "validation_pr_auc": 0.8789005279541016,
+      "parameters": 137665,
+      "fit_samples": 40000,
+      "epochs": 3
+    },
+    {
+      "variant": {
+        "embedding_dim": 32
+      },
+      "validation_pr_auc": 0.8778806924819946,
+      "parameters": 130657,
+      "fit_samples": 40000,
+      "epochs": 3
+    },
+    {
+      "variant": {
+        "learning_rate": 0.002
+      },
+      "validation_pr_auc": 0.8935593366622925,
+      "parameters": 154049,
+      "fit_samples": 40000,
+      "epochs": 3
+    }
+  ],
+  "truncation_rate_train": 0.010565,
+  "history": [
+    {
+      "epoch": 1,
+      "accuracy": 0.8982049822807312,
+      "loss": 0.3146815299987793,
+      "pr_auc": 0.8729742765426636,
+      "val_accuracy": 0.916450023651123,
+      "val_loss": 0.2670438289642334,
+      "val_pr_auc": 0.9084352254867554,
+      "learning_rate": 0.0020000000949949026
+    },
+    {
+      "epoch": 2,
+      "accuracy": 0.9303449988365173,
+      "loss": 0.2525087594985962,
+      "pr_auc": 0.9165136218070984,
+      "val_accuracy": 0.9383749961853027,
+      "val_loss": 0.21040359139442444,
+      "val_pr_auc": 0.9175072908401489,
+      "learning_rate": 0.0020000000949949026
+    },
+    {
+      "epoch": 3,
+      "accuracy": 0.9380199909210205,
+      "loss": 0.23203898966312408,
+      "pr_auc": 0.9284776449203491,
+      "val_accuracy": 0.9378499984741211,
+      "val_loss": 0.20100942254066467,
+      "val_pr_auc": 0.9211500287055969,
+      "learning_rate": 0.0020000000949949026
+    },
+    {
+      "epoch": 4,
+      "accuracy": 0.9420949816703796,
+      "loss": 0.21879668533802032,
+      "pr_auc": 0.9354677200317383,
+      "val_accuracy": 0.9381750226020813,
+      "val_loss": 0.19100667536258698,
+      "val_pr_auc": 0.9237730503082275,
+      "learning_rate": 0.0020000000949949026
+    },
+    {
+      "epoch": 5,
+      "accuracy": 0.9459350109100342,
+      "loss": 0.20708008110523224,
+      "pr_auc": 0.9413453340530396,
+      "val_accuracy": 0.9354000091552734,
+      "val_loss": 0.20411346852779388,
+      "val_pr_auc": 0.9219907522201538,
+      "learning_rate": 0.0010000000474974513
+    },
+    {
+      "epoch": 6,
+      "accuracy": 0.9531599879264832,
+      "loss": 0.1835554838180542,
+      "pr_auc": 0.9519505500793457,
+      "val_accuracy": 0.9365249872207642,
+      "val_loss": 0.20709328353405,
+      "val_pr_auc": 0.9275293946266174,
+      "learning_rate": 0.0005000000237487257
+    },
+    {
+      "epoch": 7,
+      "accuracy": 0.9588149785995483,
+      "loss": 0.16443832218647003,
+      "pr_auc": 0.9599232077598572,
+      "val_accuracy": 0.9361000061035156,
+      "val_loss": 0.21436063945293427,
+      "val_pr_auc": 0.9222797751426697,
+      "learning_rate": 0.0002500000118743628
+    },
+    {
+      "epoch": 8,
+      "accuracy": 0.963100016117096,
+      "loss": 0.15066727995872498,
+      "pr_auc": 0.965258777141571,
+      "val_accuracy": 0.9348999857902527,
+      "val_loss": 0.22084946930408478,
+      "val_pr_auc": 0.919547975063324,
+      "learning_rate": 0.0001250000059371814
+    },
+    {
+      "epoch": 9,
+      "accuracy": 0.9649450182914734,
+      "loss": 0.14162565767765045,
+      "pr_auc": 0.9685548543930054,
+      "val_accuracy": 0.9389749765396118,
+      "val_loss": 0.211112841963768,
+      "val_pr_auc": 0.9175248146057129,
+      "learning_rate": 6.25000029685907e-05
+    }
+  ],
+  "best_epoch": 6,
+  "epochs_run": 9,
+  "batch_size": 256,
+  "selection_metric": "val_pr_auc",
+  "resumed_from_epoch": 0,
+  "parameters": 154049,
+  "model_summary": "Model: \"cnn_bilstm\"\n\u250f\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2533\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2513\n\u2503 Layer (type)        \u2503 Output Shape      \u2503    Param # \u2503 Connected to      \u2503\n\u2521\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2547\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2529\n\u2502 characters          \u2502 (None, 128)       \u2502          0 \u2502 -                 \u2502\n\u2502 (InputLayer)        \u2502                   \u2502            \u2502                   \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 char_embedding      \u2502 (None, 128, 64)   \u2502      5,824 \u2502 characters[0][0]  \u2502\n\u2502 (Embedding)         \u2502                   \u2502            \u2502                   \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 conv (Conv1D)       \u2502 (None, 128, 128)  \u2502     41,088 \u2502 char_embedding[0\u2026 \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 pool (MaxPooling1D) \u2502 (None, 64, 128)   \u2502          0 \u2502 conv[0][0]        \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 padding_mask        \u2502 (None, 64)        \u2502          0 \u2502 characters[0][0]  \u2502\n\u2502 (PooledPaddingMask) \u2502                   \u2502            \u2502                   \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 bilstm              \u2502 (None, 128)       \u2502     98,816 \u2502 pool[0][0],       \u2502\n\u2502 (Bidirectional)     \u2502                   \u2502            \u2502 padding_mask[0][\u2026 \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 representation      \u2502 (None, 64)        \u2502      8,256 \u2502 bilstm[0][0]      \u2502\n\u2502 (Dense)             \u2502                   \u2502            \u2502                   \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 dropout_5 (Dropout) \u2502 (None, 64)        \u2502          0 \u2502 representation[0\u2026 \u2502\n\u251c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u253c\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2524\n\u2502 malicious_probabil\u2026 \u2502 (None, 1)         \u2502         65 \u2502 dropout_5[0][0]   \u2502\n\u2502 (Dense)             \u2502                   \u2502            \u2502                   \u2502\n\u2514\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2534\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2500\u2518\n Total params: 462,149 (1.76 MB)\n Trainable params: 154,049 (601.75 KB)\n Non-trainable params: 0 (0.00 B)\n Optimizer params: 308,100 (1.18 MB)\n",
+  "layers": [
+    {
+      "name": "characters",
+      "type": "InputLayer",
+      "output_shape": "(None, 128)",
+      "parameters": 0
+    },
+    {
+      "name": "char_embedding",
+      "type": "Embedding",
+      "output_shape": "(None, 128, 64)",
+      "parameters": 5824
+    },
+    {
+      "name": "conv",
+      "type": "Conv1D",
+      "output_shape": "(None, 128, 128)",
+      "parameters": 41088
+    },
+    {
+      "name": "pool",
+      "type": "MaxPooling1D",
+      "output_shape": "(None, 64, 128)",
+      "parameters": 0
+    },
+    {
+      "name": "padding_mask",
+      "type": "PooledPaddingMask",
+      "output_shape": "(None, 64)",
+      "parameters": 0
+    },
+    {
+      "name": "bilstm",
+      "type": "Bidirectional",
+      "output_shape": "(None, 128)",
+      "parameters": 98816
+    },
+    {
+      "name": "representation",
+      "type": "Dense",
+      "output_shape": "(None, 64)",
+      "parameters": 8256
+    },
+    {
+      "name": "dropout_5",
+      "type": "Dropout",
+      "output_shape": "(None, 64)",
+      "parameters": 0
+    },
+    {
+      "name": "malicious_probability",
+      "type": "Dense",
+      "output_shape": "(None, 1)",
+      "parameters": 65
+    }
+  ]
+}

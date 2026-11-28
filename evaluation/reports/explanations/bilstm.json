@@ -1,0 +1,430 @@
+{
+ "model_id": "bilstm",
+ "model_name": "Character BiLSTM",
+ "generated_at": "2026-11-28T14:11:39+00:00",
+ "data": "validation partition",
+ "scope": "global (model-level) importance",
+ "example_local_explanation": {
+  "url": "paypal.com.account-verify.example.net/login/confirm.php?id=12345",
+  "model_id": "bilstm",
+  "source": "model-derived",
+  "features": [],
+  "characters": [
+   {
+    "index": 0,
+    "char": "p",
+    "attribution": 0.6860265731811523
+   },
+   {
+    "index": 1,
+    "char": "a",
+    "attribution": 0.3521461486816406
+   },
+   {
+    "index": 2,
+    "char": "y",
+    "attribution": 0.4437899589538574
+   },
+   {
+    "index": 3,
+    "char": "p",
+    "attribution": 0.2972068786621094
+   },
+   {
+    "index": 4,
+    "char": "a",
+    "attribution": 0.5192599296569824
+   },
+   {
+    "index": 5,
+    "char": "l",
+    "attribution": 0.5165762901306152
+   },
+   {
+    "index": 6,
+    "char": ".",
+    "attribution": -0.33458757400512695
+   },
+   {
+    "index": 7,
+    "char": "c",
+    "attribution": 0.7046151161193848
+   },
+   {
+    "index": 8,
+    "char": "o",
+    "attribution": 0.9404797554016113
+   },
+   {
+    "index": 9,
+    "char": "m",
+    "attribution": 0.9561343193054199
+   },
+   {
+    "index": 10,
+    "char": ".",
+    "attribution": 0.3599677085876465
+   },
+   {
+    "index": 11,
+    "char": "a",
+    "attribution": 0.9096031188964844
+   },
+   {
+    "index": 12,
+    "char": "c",
+    "attribution": 0.3452305793762207
+   },
+   {
+    "index": 13,
+    "char": "c",
+    "attribution": 0.36834049224853516
+   },
+   {
+    "index": 14,
+    "char": "o",
+    "attribution": 0.29815673828125
+   },
+   {
+    "index": 15,
+    "char": "u",
+    "attribution": 0.9945588111877441
+   },
+   {
+    "index": 16,
+    "char": "n",
+    "attribution": 0.7510151863098145
+   },
+   {
+    "index": 17,
+    "char": "t",
+    "attribution": 0.1851658821105957
+   },
+   {
+    "index": 18,
+    "char": "-",
+    "attribution": 1.4269509315490723
+   },
+   {
+    "index": 19,
+    "char": "v",
+    "attribution": 0.20026254653930664
+   },
+   {
+    "index": 20,
+    "char": "e",
+    "attribution": 0.007299900054931641
+   },
+   {
+    "index": 21,
+    "char": "r",
+    "attribution": -0.015560626983642578
+   },
+   {
+    "index": 22,
+    "char": "i",
+    "attribution": 0.16819190979003906
+   },
+   {
+    "index": 23,
+    "char": "f",
+    "attribution": 0.24302053451538086
+   },
+   {
+    "index": 24,
+    "char": "y",
+    "attribution": 0.2930588722229004
+   },
+   {
+    "index": 25,
+    "char": ".",
+    "attribution": 0.30106163024902344
+   },
+   {
+    "index": 26,
+    "char": "e",
+    "attribution": 0.04307985305786133
+   },
+   {
+    "index": 27,
+    "char": "x",
+    "attribution": 0.3684267997741699
+   },
+   {
+    "index": 28,
+    "char": "a",
+    "attribution": 0.28546667098999023
+   },
+   {
+    "index": 29,
+    "char": "m",
+    "attribution": 0.049182891845703125
+   },
+   {
+    "index": 30,
+    "char": "p",
+    "attribution": 0.07228517532348633
+   },
+   {
+    "index": 31,
+    "char": "l",
+    "attribution": 0.13485431671142578
+   },
+   {
+    "index": 32,
+    "char": "e",
+    "attribution": 0.0007967948913574219
+   },
+   {
+    "index": 33,
+    "char": ".",
+    "attribution": 1.2062673568725586
+   },
+   {
+    "index": 34,
+    "char": "n",
+    "attribution": 0.1653423309326172
+   },
+   {
+    "index": 35,
+    "char": "e",
+    "attribution": 0.06941556930541992
+   },
+   {
+    "index": 36,
+    "char": "t",
+    "attribution": 0.16878747940063477
+   },
+   {
+    "index": 37,
+    "char": "/",
+    "attribution": 0.052145957946777344
+   },
+   {
+    "index": 38,
+    "char": "l",
+    "attribution": 0.03511953353881836
+   },
+   {
+    "index": 39,
+    "char": "o",
+    "attribution": 0.016293048858642578
+   },
+   {
+    "index": 40,
+    "char": "g",
+    "attribution": -0.04766845703125
+   },
+   {
+    "index": 41,
+    "char": "i",
+    "attribution": -0.009770870208740234
+   },
+   {
+    "index": 42,
+    "char": "n",
+    "attribution": -0.03137350082397461
+   },
+   {
+    "index": 43,
+    "char": "/",
+    "attribution": 0.22179460525512695
+   },
+   {
+    "index": 44,
+    "char": "c",
+    "attribution": -0.07682323455810547
+   },
+   {
+    "index": 45,
+    "char": "o",
+    "attribution": -0.07221460342407227
+   },
+   {
+    "index": 46,
+    "char": "n",
+    "attribution": -0.0635991096496582
+   },
+   {
+    "index": 47,
+    "char": "f",
+    "attribution": -0.10454463958740234
+   },
+   {
+    "index": 48,
+    "char": "i",
+    "attribution": -0.08136320114135742
+   },
+   {
+    "index": 49,
+    "char": "r",
+    "attribution": -0.07332563400268555
+   },
+   {
+    "index": 50,
+    "char": "m",
+    "attribution": -0.14449357986450195
+   },
+   {
+    "index": 51,
+    "char": ".",
+    "attribution": 0.21031904220581055
+   },
+   {
+    "index": 52,
+    "char": "p",
+    "attribution": -0.18229341506958008
+   },
+   {
+    "index": 53,
+    "char": "h",
+    "attribution": -0.08426856994628906
+   },
+   {
+    "index": 54,
+    "char": "p",
+    "attribution": -0.16328001022338867
+   },
+   {
+    "index": 55,
+    "char": "?",
+    "attribution": 0.01243734359741211
+   },
+   {
+    "index": 56,
+    "char": "i",
+    "attribution": -0.15827465057373047
+   },
+   {
+    "index": 57,
+    "char": "d",
+    "attribution": -0.13017845153808594
+   },
+   {
+    "index": 58,
+    "char": "=",
+    "attribution": -0.5319933891296387
+   },
+   {
+    "index": 59,
+    "char": "1",
+    "attribution": -0.4865584373474121
+   },
+   {
+    "index": 60,
+    "char": "2",
+    "attribution": -0.44393348693847656
+   },
+   {
+    "index": 61,
+    "char": "3",
+    "attribution": -0.6310296058654785
+   },
+   {
+    "index": 62,
+    "char": "4",
+    "attribution": -0.8158130645751953
+   },
+   {
+    "index": 63,
+    "char": "5",
+    "attribution": -0.6457982063293457
+   }
+  ],
+  "segments": [
+   {
+    "text": "12345",
+    "start": 59,
+    "end": 64,
+    "part": "query",
+    "attribution": -3.8511085510253906,
+    "direction": "towards benign"
+   },
+   {
+    "text": "paypal",
+    "start": 0,
+    "end": 6,
+    "part": "host",
+    "attribution": 3.567222833633423,
+    "direction": "towards malicious"
+   },
+   {
+    "text": "com",
+    "start": 7,
+    "end": 10,
+    "part": "host",
+    "attribution": 2.4428727626800537,
+    "direction": "towards malicious"
+   },
+   {
+    "text": "example",
+    "start": 26,
+    "end": 33,
+    "part": "host",
+    "attribution": 1.655416488647461,
+    "direction": "towards malicious"
+   },
+   {
+    "text": "verify",
+    "start": 19,
+    "end": 25,
+    "part": "host",
+    "attribution": 0.8194174766540527,
+    "direction": "towards malicious"
+   },
+   {
+    "text": "net",
+    "start": 34,
+    "end": 37,
+    "part": "host",
+    "attribution": 0.6961169242858887,
+    "direction": "towards malicious"
+   },
+   {
+    "text": "php",
+    "start": 52,
+    "end": 55,
+    "part": "path",
+    "attribution": -0.49898862838745117,
+    "direction": "towards benign"
+   },
+   {
+    "text": "confirm",
+    "start": 44,
+    "end": 51,
+    "part": "path",
+    "attribution": -0.33608388900756836,
+    "direction": "towards benign"
+   },
+   {
+    "text": "id",
+    "start": 56,
+    "end": 58,
+    "part": "query",
+    "attribution": -0.2863631248474121,
+    "direction": "towards benign"
+   },
+   {
+    "text": "account",
+    "start": 11,
+    "end": 18,
+    "part": "host",
+    "attribution": 0.27318525314331055,
+    "direction": "towards malicious"
+   },
+   {
+    "text": "login",
+    "start": 38,
+    "end": 43,
+    "part": "path",
+    "attribution": 0.08350419998168945,
+    "direction": "towards malicious"
+   }
+  ],
+  "method": "Character and segment occlusion",
+  "unit": "change in log-odds",
+  "truncated": false,
+  "analysed_characters": 64
+ },
+ "seconds": 0.4
+}

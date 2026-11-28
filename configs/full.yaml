@@ -1,0 +1,5 @@
+name: full
+purpose: all eligible training rows; intended for a machine with 32 GB RAM or a Colab/Kaggle GPU
+samples: {train: null, validation: null, calibration: null}
+deep: {epochs: 20, batch_size: 1024, patience: 3}
+search: {enabled: false}

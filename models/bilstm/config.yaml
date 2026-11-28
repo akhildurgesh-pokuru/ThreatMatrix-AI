@@ -1,0 +1,6 @@
+embedding_dim: 64
+lstm_units: 64
+dense_units: 64
+dropout: 0.3
+learning_rate: 0.001
+max_epochs: 30

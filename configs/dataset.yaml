@@ -1,0 +1,11 @@
+# Paths are relative to the project root. Override with SAFEURL_<KEY> environment variables.
+paths:
+  train_csv: data/raw/train_dataset.csv
+  test_csv: data/raw/test_dataset.csv
+  train_parquet: data/interim/train.parquet
+  test_parquet: data/interim/test.parquet
+source_url: https://www.kaggle.com/datasets/pilarpieiro/tabular-dataset-ready-for-malicious-url-detection
+# Verified by the dataset audit (source x label cross-tabulation, docs/DATASET_AUDIT.md).
+label_mapping:
+  0: benign
+  1: malicious

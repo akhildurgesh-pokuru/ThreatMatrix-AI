@@ -1,0 +1,9 @@
+embedding_dim: 64
+filters: 128
+kernel_size: 5
+lstm_units: 64
+numeric_units: [64, 32]
+fusion_units: [128, 64]
+dropout: 0.3
+learning_rate: 0.001
+max_epochs: 30

@@ -1,0 +1,5 @@
+name: smoke
+purpose: pipeline correctness only; these metrics are not results
+samples: {train: 10000, validation: 2000, calibration: 2000}
+deep: {epochs: 2, batch_size: 256, patience: 2}
+search: {enabled: false}

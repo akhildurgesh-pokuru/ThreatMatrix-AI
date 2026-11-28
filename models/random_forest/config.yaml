@@ -1,0 +1,8 @@
+class_weight: balanced
+search_sample: 60000
+candidates:
+  - {n_estimators: 100, max_depth: 30, min_samples_split: 5, min_samples_leaf: 2, max_features: sqrt, criterion: gini}
+  - {n_estimators: 100, max_depth: 20, min_samples_split: 5, min_samples_leaf: 3, max_features: sqrt, criterion: gini}
+  - {n_estimators: 200, max_depth: 30, min_samples_split: 5, min_samples_leaf: 2, max_features: sqrt, criterion: gini}
+  - {n_estimators: 100, max_depth: 30, min_samples_split: 10, min_samples_leaf: 2, max_features: 0.3, criterion: gini}
+  - {n_estimators: 100, max_depth: 30, min_samples_split: 5, min_samples_leaf: 2, max_features: sqrt, criterion: entropy}

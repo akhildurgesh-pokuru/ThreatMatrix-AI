@@ -1,0 +1,17 @@
+embedding_dim: 64
+filters: 128
+kernel_size: 5
+lstm_units: 64
+dense_units: 64
+dropout: 0.3
+learning_rate: 0.001
+max_epochs: 30
+experiments:           # short trials on a training subset, selected by validation PR-AUC
+  sample: 40000
+  epochs: 3
+  variants:
+    - {}
+    - {filters: 64}
+    - {kernel_size: 3}
+    - {embedding_dim: 32}
+    - {learning_rate: 0.002}

@@ -1,0 +1,9 @@
+solver: lbfgs
+max_iter: 3000
+class_weight: balanced
+penalty: l2
+candidates:
+  - {C: 1.0}
+  - {C: 0.01}
+  - {C: 0.1}
+  - {C: 10.0}

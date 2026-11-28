@@ -1,0 +1,5 @@
+{
+  "model_id": "ensemble",
+  "validation_macro_f1": 0.9257371536152565,
+  "reason": "soft-voting ensemble improved validation macro F1 by 0.0043 over dual_input_hybrid"
+}

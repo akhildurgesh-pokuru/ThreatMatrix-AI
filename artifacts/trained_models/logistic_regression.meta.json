@@ -1,0 +1,140 @@
+{
+  "model_id": "logistic_regression",
+  "display_name": "Logistic Regression",
+  "input_kind": "numeric",
+  "version": "development-d65769d6",
+  "run_signature": "d65769d67f9219fc",
+  "profile": "development",
+  "trained_at": "2026-11-28T11:54:07+00:00",
+  "seed": 42,
+  "training_seconds": 10.44,
+  "split_id": "62a76ebb8530",
+  "dataset_fingerprint": "c8f006add055e086",
+  "feature_schema": "safeurl-lexical-1-5e2ca4b56c",
+  "n_features": 95,
+  "sample_counts": {
+    "train": 200000,
+    "validation": 40000,
+    "calibration": 40000
+  },
+  "class_weights": {
+    "0": 0.6377835745218218,
+    "1": 2.314439789848867
+  },
+  "artifact": "logistic_regression.joblib",
+  "artifact_sha256": "c7112d343aa33b8ffc461e2fabca8493bb4acc4b9290606501ee97d7afc391b8",
+  "artifact_bytes": 4385,
+  "metrics_at_default_threshold": {
+    "train": {
+      "samples": 200000,
+      "malicious_samples": 43207,
+      "benign_samples": 156793,
+      "accuracy": 0.887935,
+      "precision": 0.7060198945824911,
+      "recall": 0.8246348971231513,
+      "f1": 0.7607314807895551,
+      "benign_precision": 0.9493292495352228,
+      "benign_recall": 0.9053784288839425,
+      "benign_f1": 0.9268330901291757,
+      "macro_precision": 0.827674572058857,
+      "macro_recall": 0.8650066630035469,
+      "macro_f1": 0.8437822854593654,
+      "weighted_f1": 0.8909493289554907,
+      "balanced_accuracy": 0.8650066630035469,
+      "true_positives": 35630,
+      "true_negatives": 141957,
+      "false_positives": 14836,
+      "false_negatives": 7577,
+      "false_positive_rate": 0.09462157111605747,
+      "false_negative_rate": 0.17536510287684867,
+      "specificity": 0.9053784288839425,
+      "threshold": 0.5,
+      "roc_auc": 0.9269216637158941,
+      "average_precision": 0.8587804895814303,
+      "pr_auc": 0.8588629036354944,
+      "brier_score": 0.08976909430570593,
+      "expected_calibration_error": 0.11787137767276008
+    },
+    "validation": {
+      "samples": 40000,
+      "malicious_samples": 8838,
+      "benign_samples": 31162,
+      "accuracy": 0.896575,
+      "precision": 0.7423445716053202,
+      "recall": 0.814663951120163,
+      "f1": 0.7768247289205373,
+      "benign_precision": 0.9459423781393353,
+      "benign_recall": 0.9198061741865092,
+      "benign_f1": 0.9326912125994501,
+      "macro_precision": 0.8441434748723278,
+      "macro_recall": 0.867235062653336,
+      "macro_f1": 0.8547579707599937,
+      "weighted_f1": 0.8982525130305943,
+      "balanced_accuracy": 0.867235062653336,
+      "true_positives": 7200,
+      "true_negatives": 28663,
+      "false_positives": 2499,
+      "false_negatives": 1638,
+      "false_positive_rate": 0.08019382581349078,
+      "false_negative_rate": 0.18533604887983707,
+      "specificity": 0.9198061741865092,
+      "threshold": 0.5,
+      "roc_auc": 0.9282336969936533,
+      "average_precision": 0.8605821091929913,
+      "pr_auc": 0.8606867258085311,
+      "brier_score": 0.08485298224813043,
+      "expected_calibration_error": 0.10469228983936595
+    }
+  },
+  "environment": {
+    "python": "3.11.14",
+    "machine": "arm64",
+    "system": "Darwin"
+  },
+  "implementation": "sklearn.linear_model.LogisticRegression",
+  "hyperparameters": {
+    "C": 0.1,
+    "solver": "lbfgs",
+    "penalty": "l2",
+    "class_weight": "balanced",
+    "max_iter": 3000
+  },
+  "search": [
+    {
+      "params": {
+        "C": 1.0
+      },
+      "validation_average_precision": 0.8603253478615415,
+      "seconds": 2.6,
+      "fit_samples": 200000
+    },
+    {
+      "params": {
+        "C": 0.01
+      },
+      "validation_average_precision": 0.859419672011227,
+      "seconds": 1.3,
+      "fit_samples": 200000
+    },
+    {
+      "params": {
+        "C": 0.1
+      },
+      "validation_average_precision": 0.8605617277328843,
+      "seconds": 2.0,
+      "fit_samples": 200000
+    },
+    {
+      "params": {
+        "C": 10.0
+      },
+      "validation_average_precision": 0.8602073053257104,
+      "seconds": 2.6,
+      "fit_samples": 200000
+    }
+  ],
+  "convergence": {
+    "iterations": 99,
+    "converged": true
+  }
+}

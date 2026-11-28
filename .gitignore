@@ -1,0 +1,37 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+# Node
+node_modules/
+frontend/dist/
+# Data (never commit the datasets or anything derived row-by-row from them)
+data/raw/
+data/interim/
+data/processed/
+data/splits/**/*.parquet
+evaluation/predictions/
+evaluation/profiles/
+# Large artifacts: distribute separately (see docs/DEPLOYMENT_GUIDE.md)
+artifacts/trained_models/*.joblib
+artifacts/trained_models/*.keras
+artifacts/trained_models/*.json
+!artifacts/trained_models/*.meta.json
+!artifacts/trained_models/*.calibration.json
+!artifacts/trained_models/production.json
+!artifacts/trained_models/ensemble.json
+artifacts/checkpoints/
+artifacts/profiles/
+artifacts/versions/
+# Secrets, history database, logs, temporary files
+.env
+database/
+logs/
+*.db
+*.tmp
+*.lock
+.DS_Store
+research/*.pdf
+.claude/
+safeurl_src.zip

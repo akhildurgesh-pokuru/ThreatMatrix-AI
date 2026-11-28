@@ -1,0 +1,468 @@
+{
+  "project": "SafeURL-AI",
+  "updated": "2026-11-28T14:19:03+00:00",
+  "phases": {
+    "01": {
+      "name": "Research paper analysis and planning",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "02": {
+      "name": "Environment inspection and initialisation",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "03": {
+      "name": "Dataset exploration and quality analysis",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "04": {
+      "name": "Preprocessing and feature engineering",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "05": {
+      "name": "Splits and leakage prevention",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "06": {
+      "name": "Logistic Regression",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "07": {
+      "name": "Random Forest",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "08": {
+      "name": "Support Vector Machine",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "09": {
+      "name": "XGBoost",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "10": {
+      "name": "Gradient Boosting",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "11": {
+      "name": "Multilayer Perceptron",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "12": {
+      "name": "CNN",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "13": {
+      "name": "BiLSTM",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "14": {
+      "name": "Hybrid CNN + BiLSTM",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "15": {
+      "name": "Dual-input hybrid (optional)",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "16": {
+      "name": "Calibration and threshold selection",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "17": {
+      "name": "Held-out test evaluation",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "18": {
+      "name": "Model comparison and analysis",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "19": {
+      "name": "Explainable AI",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "20": {
+      "name": "Model registry and inference",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "21": {
+      "name": "FastAPI backend",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "22": {
+      "name": "SQLite scan history",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "23": {
+      "name": "React frontend",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "24": {
+      "name": "Integration",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "25": {
+      "name": "Unit and integration testing",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "26": {
+      "name": "Security testing and performance",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "27": {
+      "name": "Deployment configuration (local)",
+      "status": "Partially completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    },
+    "28": {
+      "name": "Documentation and verification",
+      "status": "Completed",
+      "updated": "2026-11-28T14:19:03+00:00"
+    }
+  },
+  "runs": {
+    "smoke:logistic_regression": {
+      "status": "Completed",
+      "updated": "2026-11-28T11:51:52+00:00",
+      "training_seconds": 0.09,
+      "validation_macro_f1": 0.8397053939134949
+    },
+    "smoke:random_forest": {
+      "status": "Completed",
+      "updated": "2026-11-28T11:51:56+00:00",
+      "training_seconds": 0.32,
+      "validation_macro_f1": 0.8616039797881638
+    },
+    "smoke:svm": {
+      "status": "Completed",
+      "updated": "2026-11-28T11:52:01+00:00",
+      "training_seconds": 3.99,
+      "validation_macro_f1": 0.8476716831313553
+    },
+    "smoke:xgboost": {
+      "status": "Completed",
+      "updated": "2026-11-28T11:52:03+00:00",
+      "training_seconds": 0.26,
+      "validation_macro_f1": 0.8641141934904886
+    },
+    "smoke:gradient_boosting": {
+      "status": "Completed",
+      "updated": "2026-11-28T11:52:08+00:00",
+      "training_seconds": 2.86,
+      "validation_macro_f1": 0.8663288164224596
+    },
+    "smoke:mlp": {
+      "status": "Completed",
+      "updated": "2026-11-28T11:52:15+00:00",
+      "training_seconds": 0.96,
+      "validation_macro_f1": 0.7737669907134186
+    },
+    "smoke:cnn": {
+      "status": "Completed",
+      "updated": "2026-11-28T11:52:24+00:00",
+      "training_seconds": 3.78,
+      "validation_macro_f1": 0.7931277022693891
+    },
+    "smoke:bilstm": {
+      "status": "Completed",
+      "updated": "2026-11-28T11:52:41+00:00",
+      "training_seconds": 11.0,
+      "validation_macro_f1": 0.7612529494313494
+    },
+    "smoke:cnn_bilstm": {
+      "status": "Completed",
+      "updated": "2026-11-28T11:52:56+00:00",
+      "training_seconds": 9.45,
+      "validation_macro_f1": 0.7944206541302055
+    },
+    "smoke:dual_input_hybrid": {
+      "status": "Completed",
+      "updated": "2026-11-28T11:53:12+00:00",
+      "training_seconds": 9.84,
+      "validation_macro_f1": 0.815935106972162
+    },
+    "development:logistic_regression": {
+      "status": "Completed",
+      "updated": "2026-11-28T11:54:07+00:00",
+      "training_seconds": 10.44,
+      "validation_macro_f1": 0.8547579707599937
+    },
+    "development:random_forest": {
+      "status": "Completed",
+      "updated": "2026-11-28T11:54:35+00:00",
+      "training_seconds": 23.04,
+      "validation_macro_f1": 0.8845030810256538
+    },
+    "development:svm": {
+      "status": "Completed",
+      "updated": "2026-11-28T11:55:16+00:00",
+      "training_seconds": 38.99,
+      "validation_macro_f1": 0.8555703805447237
+    },
+    "development:xgboost": {
+      "status": "Completed",
+      "updated": "2026-11-28T11:55:44+00:00",
+      "training_seconds": 24.74,
+      "validation_macro_f1": 0.8856610438465746
+    },
+    "development:gradient_boosting": {
+      "status": "Completed",
+      "updated": "2026-11-28T11:58:06+00:00",
+      "training_seconds": 135.55,
+      "validation_macro_f1": 0.8874462650651425
+    },
+    "development:mlp": {
+      "status": "Completed",
+      "updated": "2026-11-28T11:58:43+00:00",
+      "training_seconds": 28.08,
+      "validation_macro_f1": 0.880514463708332
+    },
+    "development:cnn": {
+      "status": "Completed",
+      "updated": "2026-11-28T12:09:30+00:00",
+      "training_seconds": 619.67,
+      "validation_macro_f1": 0.8942909432884754
+    },
+    "development:bilstm": {
+      "status": "Completed",
+      "updated": "2026-11-28T12:52:42+00:00",
+      "training_seconds": 2533.66,
+      "validation_macro_f1": 0.8810968795039209
+    },
+    "smoke:evaluate:logistic_regression": {
+      "status": "Completed",
+      "test_rows": 2000,
+      "updated": "2026-11-28T12:20:36+00:00"
+    },
+    "smoke:evaluate:random_forest": {
+      "status": "Completed",
+      "test_rows": 2000,
+      "updated": "2026-11-28T12:20:37+00:00"
+    },
+    "smoke:evaluate:svm": {
+      "status": "Completed",
+      "test_rows": 2000,
+      "updated": "2026-11-28T12:20:37+00:00"
+    },
+    "smoke:evaluate:xgboost": {
+      "status": "Completed",
+      "test_rows": 2000,
+      "updated": "2026-11-28T12:20:37+00:00"
+    },
+    "smoke:evaluate:gradient_boosting": {
+      "status": "Completed",
+      "test_rows": 2000,
+      "updated": "2026-11-28T12:20:39+00:00"
+    },
+    "smoke:evaluate:mlp": {
+      "status": "Completed",
+      "test_rows": 2000,
+      "updated": "2026-11-28T12:20:40+00:00"
+    },
+    "smoke:evaluate:cnn": {
+      "status": "Completed",
+      "test_rows": 2000,
+      "updated": "2026-11-28T12:20:41+00:00"
+    },
+    "smoke:evaluate:bilstm": {
+      "status": "Completed",
+      "test_rows": 2000,
+      "updated": "2026-11-28T12:22:06+00:00"
+    },
+    "smoke:explain:logistic_regression": {
+      "status": "Completed",
+      "seconds": 0.9,
+      "updated": "2026-11-28T12:18:52+00:00"
+    },
+    "smoke:explain:random_forest": {
+      "status": "Completed",
+      "seconds": 15.9,
+      "updated": "2026-11-28T12:19:08+00:00"
+    },
+    "smoke:explain:svm": {
+      "status": "Completed",
+      "seconds": 0.8,
+      "updated": "2026-11-28T12:19:09+00:00"
+    },
+    "smoke:explain:xgboost": {
+      "status": "Completed",
+      "seconds": 1.7,
+      "updated": "2026-11-28T12:19:11+00:00"
+    },
+    "smoke:explain:gradient_boosting": {
+      "status": "Completed",
+      "seconds": 12.7,
+      "updated": "2026-11-28T12:19:24+00:00"
+    },
+    "smoke:explain:mlp": {
+      "status": "Completed",
+      "seconds": 6.9,
+      "updated": "2026-11-28T12:19:37+00:00"
+    },
+    "smoke:explain:cnn": {
+      "status": "Completed",
+      "seconds": 0.2,
+      "updated": "2026-11-28T12:19:37+00:00"
+    },
+    "smoke:explain:bilstm": {
+      "status": "Completed",
+      "seconds": 0.6,
+      "updated": "2026-11-28T12:19:38+00:00"
+    },
+    "smoke:evaluate:cnn_bilstm": {
+      "status": "Completed",
+      "test_rows": 2000,
+      "updated": "2026-11-28T12:22:45+00:00"
+    },
+    "smoke:evaluate:dual_input_hybrid": {
+      "status": "Completed",
+      "test_rows": 2000,
+      "updated": "2026-11-28T12:23:24+00:00"
+    },
+    "smoke:explain:cnn_bilstm": {
+      "status": "Completed",
+      "seconds": 0.8,
+      "updated": "2026-11-28T12:23:38+00:00"
+    },
+    "smoke:explain:dual_input_hybrid": {
+      "status": "Completed",
+      "seconds": 113.3,
+      "updated": "2026-11-28T12:25:31+00:00"
+    },
+    "development:cnn_bilstm": {
+      "status": "Completed",
+      "updated": "2026-11-28T13:22:53+00:00",
+      "training_seconds": 1761.22,
+      "validation_macro_f1": 0.9083249349384384
+    },
+    "development:dual_input_hybrid": {
+      "status": "Completed",
+      "updated": "2026-11-28T13:44:02+00:00",
+      "training_seconds": 1224.75,
+      "validation_macro_f1": 0.9096637742136373
+    },
+    "development:evaluate:logistic_regression": {
+      "status": "Completed",
+      "test_rows": 1682213,
+      "updated": "2026-11-28T14:06:21+00:00"
+    },
+    "development:evaluate:random_forest": {
+      "status": "Completed",
+      "test_rows": 1682213,
+      "updated": "2026-11-28T14:06:24+00:00"
+    },
+    "development:evaluate:svm": {
+      "status": "Completed",
+      "test_rows": 1682213,
+      "updated": "2026-11-28T14:06:28+00:00"
+    },
+    "development:evaluate:xgboost": {
+      "status": "Completed",
+      "test_rows": 1682213,
+      "updated": "2026-11-28T14:06:31+00:00"
+    },
+    "development:evaluate:gradient_boosting": {
+      "status": "Completed",
+      "test_rows": 1682213,
+      "updated": "2026-11-28T14:06:38+00:00"
+    },
+    "development:evaluate:mlp": {
+      "status": "Completed",
+      "test_rows": 1682213,
+      "updated": "2026-11-28T14:06:43+00:00"
+    },
+    "development:evaluate:cnn": {
+      "status": "Completed",
+      "test_rows": 1682213,
+      "updated": "2026-11-28T14:06:47+00:00"
+    },
+    "development:evaluate:bilstm": {
+      "status": "Completed",
+      "test_rows": 1682213,
+      "updated": "2026-11-28T14:07:40+00:00"
+    },
+    "development:evaluate:cnn_bilstm": {
+      "status": "Completed",
+      "test_rows": 1682213,
+      "updated": "2026-11-28T14:08:10+00:00"
+    },
+    "development:evaluate:dual_input_hybrid": {
+      "status": "Completed",
+      "test_rows": 1682213,
+      "updated": "2026-11-28T14:08:40+00:00"
+    },
+    "development:explain:logistic_regression": {
+      "status": "Completed",
+      "seconds": 0.8,
+      "updated": "2026-11-28T14:09:11+00:00"
+    },
+    "development:explain:random_forest": {
+      "status": "Completed",
+      "seconds": 119.4,
+      "updated": "2026-11-28T14:11:10+00:00"
+    },
+    "development:explain:svm": {
+      "status": "Completed",
+      "seconds": 0.6,
+      "updated": "2026-11-28T14:11:11+00:00"
+    },
+    "development:explain:xgboost": {
+      "status": "Completed",
+      "seconds": 2.9,
+      "updated": "2026-11-28T14:11:14+00:00"
+    },
+    "development:explain:gradient_boosting": {
+      "status": "Completed",
+      "seconds": 14.1,
+      "updated": "2026-11-28T14:11:29+00:00"
+    },
+    "development:explain:mlp": {
+      "status": "Completed",
+      "seconds": 4.8,
+      "updated": "2026-11-28T14:11:39+00:00"
+    },
+    "development:explain:cnn": {
+      "status": "Completed",
+      "seconds": 0.1,
+      "updated": "2026-11-28T14:11:39+00:00"
+    },
+    "development:explain:bilstm": {
+      "status": "Completed",
+      "seconds": 0.4,
+      "updated": "2026-11-28T14:11:39+00:00"
+    },
+    "development:explain:cnn_bilstm": {
+      "status": "Completed",
+      "seconds": 0.3,
+      "updated": "2026-11-28T14:11:40+00:00"
+    },
+    "development:explain:dual_input_hybrid": {
+      "status": "Completed",
+      "seconds": 152.2,
+      "updated": "2026-11-28T14:14:12+00:00"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+learning_rate: 0.001
+dropout: 0.3
+units: [128, 64, 32]
+batch_size: 512
+max_epochs: 25

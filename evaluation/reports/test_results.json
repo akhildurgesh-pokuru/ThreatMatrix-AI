@@ -1,0 +1,27 @@
+{
+  "run_at": "2026-11-28T14:25:05+00:00",
+  "backend (pytest)": {
+    "exit_code": 0,
+    "passed": 141,
+    "failed": 0,
+    "skipped": 0,
+    "total": 141,
+    "skip_reasons": []
+  },
+  "frontend (vitest)": {
+    "exit_code": 0,
+    "passed": 7,
+    "failed": 0,
+    "skipped": 0,
+    "total": 7,
+    "skip_reasons": []
+  },
+  "frontend typecheck and build": {
+    "exit_code": 0,
+    "passed": 0,
+    "failed": 0,
+    "skipped": 0,
+    "total": 0,
+    "skip_reasons": []
+  }
+}

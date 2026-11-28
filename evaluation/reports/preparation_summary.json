@@ -1,0 +1,78 @@
+{
+  "train_cleaning": {
+    "rows_in": 6728848,
+    "rows_out": 6728846,
+    "dropped": {
+      "empty_hostname": 2
+    }
+  },
+  "test_cleaning": {
+    "rows_in": 1682213,
+    "rows_out": 1682213,
+    "dropped": {}
+  },
+  "training_pool": {
+    "clean_rows": 6728846,
+    "unique_urls": 6295926,
+    "duplicate_rows_removed": 432920,
+    "conflicting_urls_removed": 1074,
+    "rows_with_conflicting_urls": 2169,
+    "eligible_rows": 6294852,
+    "domains_in_multiple_partitions": 0,
+    "partitions": [
+      {
+        "partition": "calibration",
+        "label": 0,
+        "rows": 477622,
+        "domains": 404944
+      },
+      {
+        "partition": "calibration",
+        "label": 1,
+        "rows": 188220,
+        "domains": 62896
+      },
+      {
+        "partition": "train",
+        "label": 0,
+        "rows": 3933347,
+        "domains": 3244334
+      },
+      {
+        "partition": "train",
+        "label": 1,
+        "rows": 1083906,
+        "domains": 499271
+      },
+      {
+        "partition": "validation",
+        "label": 0,
+        "rows": 476583,
+        "domains": 405154
+      },
+      {
+        "partition": "validation",
+        "label": 1,
+        "rows": 135174,
+        "domains": 62952
+      }
+    ]
+  },
+  "test_overlap": {
+    "official": {
+      "rows": 1682213,
+      "malicious": 361419,
+      "unique_urls": 1654555
+    },
+    "url_overlap_controlled": {
+      "rows": 1469084,
+      "malicious": 342478
+    },
+    "domain_overlap_controlled": {
+      "rows": 991101,
+      "malicious": 95539
+    },
+    "rows_with_url_in_train": 213129,
+    "rows_with_domain_in_train": 691112
+  }
+}
